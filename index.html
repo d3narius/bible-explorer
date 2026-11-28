@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bible explorer</title>
+<link rel="stylesheet" href="style.css?v=8">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">Bible explorer</a>
+  <div class="search">
+    <input id="q" type="search" placeholder="Search verses, characters, places" autocomplete="off" aria-label="Search">
+    <div id="suggest" class="suggest" hidden></div>
+  </div>
+  <select id="book" class="field" aria-label="Book"></select>
+  <select id="ver" class="field" aria-label="Translation" hidden></select>
+</header>
+<nav class="nav" id="nav">
+  <a href="#/timeline" data-r="timeline">Timeline</a>
+  <a href="#/characters" data-r="characters">Characters</a>
+  <a href="#/words" data-r="words"><span class="long">Word frequency</span><span class="short">Words</span></a>
+  <a href="#/chapters/1" data-r="chapters">Chapters</a>
+</nav>
+<main id="view"></main>
+<footer class="foot" id="foot"></footer>
+<script src="data/joshua_kjv.js"></script>
+<script src="data/judges_kjv.js"></script>
+<script src="data/curated_joshua.js?v=8"></script>
+<script src="data/curated_judges.js?v=8"></script>
+<script src="app.js?v=8"></script>
+</body>
+</html>
