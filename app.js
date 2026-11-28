@@ -196,6 +196,17 @@
     });
   }
 
+  // The same person in other books, from data/links.js; each link carries the matching wording
+  function elsewhere(id) {
+    return (window.LINKS || []).filter(l => l.ids[B] === id).flatMap(l => Object.keys(l.ids).filter(b => b !== B && CUR[b] && BOOKS[b]).map(b => {
+      const c = CUR[b].characters.find(x => x.id === l.ids[b]);
+      const incs = CUR[b].incidents.filter(i => i.chars.includes(c.id)).sort((x, y) => x.ch * 1000 + x.v1 - y.ch * 1000 - y.v1);
+      const chs = [...new Set(incs.map(i => i.ch))], name = BOOKS[b].name;
+      const ref = (ch, v1, v2) => `${name} ${ch}:${v1}` + (v2 > v1 ? `–${v2}` : "");
+      return { b, name, c, incs, ref, evidence: l.evidence, span: chs.length ? name + " " + chs[0] + (chs.length > 1 ? "–" + chs[chs.length - 1] : "") : name };
+    }));
+  }
+
   function viewCharacters(id) {
     if (!id || !CH[id]) {
       const list = C.characters.slice().sort((a, b) => a.order - b.order);
@@ -204,7 +215,7 @@
         <div class="grid" id="cgrid"></div>`;
       const draw = f => {
         $("#cgrid").innerHTML = list.filter(c => !f || (c.name + " " + c.role).toLowerCase().includes(f))
-          .map(c => `<a class="tile" href="#/${B}/characters/${c.id}"><b>${esc(c.name)}</b><span>${esc(c.role)} · ${charRefs(c)}</span></a>`).join("");
+          .map(c => `<a class="tile" href="#/${B}/characters/${c.id}"><b>${esc(c.name)}</b><span>${esc(c.role)} · ${charRefs(c)}${elsewhere(c.id).map(o => ` · also ${esc(o.span)}`).join("")}</span></a>`).join("");
       };
       draw("");
       $("#cf").addEventListener("input", e => draw(e.target.value.trim().toLowerCase()));
@@ -232,15 +243,26 @@
         title: CH[o].name, sub: `${shared[o]} shared passage${shared[o] > 1 ? "s" : ""}`, act: "char", arg: o
       }))
     });
+    const others = elsewhere(id);
+    others.forEach(o => branches.push({
+      label: `In ${o.name}`, color: "#b45309",
+      leaves: o.incs.map(i => ({ title: i.title, sub: o.ref(i.ch, i.v1, i.v2), act: "go", arg: `#/${o.b}/chapters/${i.ch}?v=${i.v1}-${i.v2}` }))
+    }));
+    const otherCards = others.map(o => `<h2>Also in ${esc(o.name)}</h2><div class="card">
+        <p><a href="#/${o.b}/characters/${o.c.id}"><b>${esc(o.c.name)}</b></a> <span class="muted">${esc(o.c.role)} · ${esc(o.span)}</span></p>
+        <p class="muted">Shown here because both books use the same words for this person:</p>
+        ${o.evidence.map(e => `<p class="quote">“${esc(e.quote)}” <a href="#/${e.book}/chapters/${e.ref.split(":")[0]}?v=${e.ref.split(":")[1]}-${e.ref.split(":")[1]}">${esc(BOOKS[e.book].name)} ${e.ref}</a></p>`).join("")}
+        <h3>References in ${esc(o.name)}</h3><div class="chips">${o.incs.map(i => `<a class="chip" href="#/${o.b}/chapters/${i.ch}?v=${i.v1}-${i.v2}">${o.ref(i.ch, i.v1, i.v2)}</a>`).join("")}</div></div>`).join("");
     $("#view").innerHTML = `<p class="muted"><a href="#/${B}/characters">All characters</a></p>
-      <h1>${esc(c.name)}</h1><p class="muted">${refLinks(c.role)} · ${charRefs(c)}</p>
+      <h1>${esc(c.name)}</h1><p class="muted">${refLinks(c.role)} · ${charRefs(c)}${others.map(o => ` · also <a href="#/${o.b}/characters/${o.c.id}">${esc(o.span)}</a>`).join("")}</p>
       <div class="card"><p>${refLinks(c.summary)}</p>
         <div class="stats"><div class="stat"><b>${c.incidents.length}</b><span>incidents</span></div>
         <div class="stat"><b>${c.chapters.length}</b><span>chapters</span></div>
         ${c.aliases.length ? `<div class="stat"><b>${Object.values(c.mentions).reduce((a, b) => a + b, 0)}</b><span>name mentions</span></div>` : ""}</div>
-        <h3>Where ${esc(c.name)} appears</h3><div class="spark">${spark}</div><div class="spark-lbl">${sl}</div>
+        <h3>Where ${esc(c.name)} appears</h3><div class="spark" style="--n:${V.length}">${spark}</div><div class="spark-lbl" style="--n:${V.length}">${sl}</div>
         <h3>References</h3><div class="chips">${c.incidents.map(i => `<a class="chip" href="#/${B}/chapters/${i.ch}?v=${i.v1}-${i.v2}">${refStr(i.ch, i.v1, i.v2)}</a>`).join("") || '<span class="muted">No curated incidents</span>'}</div></div>
-      <h2>Incident mind map</h2><p class="muted">Passages where ${esc(c.name)} appears, by chapter. Click one to read it.</p>
+      ${otherCards}
+      <h2>Incident mind map</h2><p class="muted">Passages where ${esc(c.name)} appears, by chapter${others.length ? ", including other books" : ""}. Click one to read it.</p>
       <div class="card">${tree(c.name, c.role, branches)}</div><div id="panel"></div>`;
   }
 
@@ -457,6 +479,7 @@
     else if (a === "place") location.hash = "#/" + B + "/search/" + encodeURIComponent(arg);
     else if (a === "scene") { const [x, y] = arg.split("-").map(Number); highlight(x, y); }
     else if (a === "word") showWord(arg);
+    else if (a === "go") location.hash = arg;
   }
   document.addEventListener("click", e => {
     const el = e.target.closest("[data-act]");
