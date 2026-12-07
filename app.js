@@ -111,9 +111,13 @@
   }
 
   // Verse references such as 3:10 or 13:3–5 become links to the chapter view
+  // Verse references become links; "Exodus 7:7" links into that book, a bare "7:7" into this one
   function refLinks(text) {
-    return esc(text).replace(/\b(\d{1,2}):(\d{1,3})(?:–(\d{1,3}))?/g, (m, ch, a, b) =>
-      +ch >= 1 && +ch <= V.length ? `<a href="#/${B}/chapters/${ch}?v=${a}-${b || a}">${m}</a>` : m);
+    const names = Object.keys(BOOKS).map(b => rx(BOOKS[b].name)).join("|");
+    return esc(text).replace(new RegExp("(?:\\b(" + names + ") )?\\b(\\d{1,3}):(\\d{1,3})(?:–(\\d{1,3}))?", "g"), (m, name, ch, a, b) => {
+      const bk = name ? Object.keys(BOOKS).find(k => BOOKS[k].name === name) : B;
+      return +ch >= 1 && +ch <= BOOKS[bk].versions[Object.keys(BOOKS[bk].versions)[0]].chapters.length ? `<a href="#/${bk}/chapters/${ch}?v=${a}-${b || a}">${m}</a>` : m;
+    });
   }
 
   function incidentPanel(id) {
@@ -131,22 +135,95 @@
 
   // ---------- views ----------
   // Books without a run of stated periods list each stated length, age, and date on its own
+  // Lives drawn to scale where the text states how they connect (data/chains.js).
+  // A position is the sum of stated years; nothing is placed that the text does not tie in.
+  const chainSum = steps => (steps || []).reduce((a, st) => a + (st.sign || 1) * st.n, 0);
+  function layoutChain(c) {
+    const at = {};
+    return c.people.map(p => {
+      const x0 = (p.born.from ? at[p.born.from] : 0) + chainSum(p.born.steps);
+      at[p.id] = x0;
+      return { ...p, x0, x1: p.life ? x0 + chainSum(p.life) : null, marks: (p.marks || []).map(m => ({ ...m, x: x0 + chainSum(m.steps) })) };
+    });
+  }
+  function stepsText(steps, c) {
+    return steps.map((st, i) => {
+      const b = st.book || c.books[0], [ch, v] = st.ref.split(":");
+      return (i ? (st.sign < 0 ? " less " : " + ") : "") + `${st.n} (<a href="#/${b}/chapters/${ch}?v=${v}-${v}">${esc(BOOKS[b].name)} ${st.ref}</a>)`;
+    }).join("");
+  }
+  function chainSVG(c, ci) {
+    const rows = layoutChain(c);
+    const max = Math.max(...rows.flatMap(r => [r.x0, r.x1 || 0, ...r.marks.map(m => m.x)]));
+    const W = 980, L = 210, R = 30, TOP = 34, LH = 32, sc = (W - L - R) / max, H = TOP + rows.length * LH + 10;
+    const step = [1, 2, 5, 10, 20, 50, 100, 200, 500].find(t => max / t <= 12) || 1000;
+    let s = `<svg viewBox="0 0 ${W} ${H}" style="min-width:720px;width:100%;display:block" role="img" aria-label="${esc(c.title)}, drawn to scale">`;
+    for (let t = 0; t <= max; t += step) {
+      const px = L + t * sc;
+      s += `<line x1="${px}" y1="${TOP - 8}" x2="${px}" y2="${H - 6}" stroke="#e4e1d8"/><text x="${px}" y="${TOP - 14}" text-anchor="middle" font-size="11" fill="#6b6860">${t}</text>`;
+    }
+    rows.forEach((r, ri) => {
+      const y = TOP + ri * LH, has = r.char && C.characters.some(x => x.id === r.char);
+      s += (has ? `<a href="#/${B}/characters/${r.char}">` : "") + `<text x="${L - 12}" y="${y + 19}" text-anchor="end" font-size="13" font-weight="600" fill="#2b2a27">${esc(r.name)}</text>` + (has ? "</a>" : "");
+      s += `<g class="ch-el" tabindex="0" data-c="${ci}" data-r="${ri}" data-m="-1">` + (r.x1 != null
+        ? `<rect x="${L + r.x0 * sc}" y="${y + 7}" width="${Math.max(2, (r.x1 - r.x0) * sc)}" height="16" rx="4" fill="#0f766e"/>`
+        : `<circle cx="${L + r.x0 * sc}" cy="${y + 15}" r="5" fill="#0f766e"/>`) + "</g>";
+      r.marks.forEach((m, mi) => {
+        s += `<g class="ch-el" tabindex="0" data-c="${ci}" data-r="${ri}" data-m="${mi}"><rect x="${L + m.x * sc - 3}" y="${y + 3}" width="6" height="24" rx="2" fill="#c2410c"/></g>`;
+      });
+    });
+    // Phones get rows with the same positions as percentages of the chart
+    const pct = x => (100 * x / max).toFixed(2) + "%";
+    const phone = `<div class="phone-only">${rows.map((r, ri) => `<div class="tl-row"><b>${esc(r.name)}</b>
+      <div class="ch-track">${r.x1 != null ? `<button class="ch-el ch-bar" data-c="${ci}" data-r="${ri}" data-m="-1" style="left:${pct(r.x0)};width:${pct(r.x1 - r.x0)}" aria-label="${esc(r.name)}"></button>`
+        : `<button class="ch-el ch-dot" data-c="${ci}" data-r="${ri}" data-m="-1" style="left:${pct(r.x0)}" aria-label="${esc(r.name)}"></button>`}` +
+      r.marks.map((m, mi) => `<button class="ch-el ch-mark" data-c="${ci}" data-r="${ri}" data-m="${mi}" style="left:${pct(m.x)}" aria-label="${esc(m.label)}"></button>`).join("") + "</div></div>").join("")}
+      <div class="ch-axis"><span>0</span><span>${max} years</span></div></div>`;
+    return `<h3>${esc(c.title)}</h3><p class="muted">${refLinks(c.note)}</p>
+      <div class="card"><div class="scroll-x desk-only">${s}</svg></div>${phone}
+      <div class="legend"><span><i style="background:#0f766e"></i>Stated length of life</span><span><i style="background:#c2410c"></i>Event at a stated age</span></div>
+      <div class="tl-info" id="chinfo-${ci}"><span class="muted">Hover or tap a bar or mark for the verses behind its place.</span></div></div>`;
+  }
+  function chainsHTML(list) {
+    if (!list.length) return "";
+    return `<h2>Lives drawn to scale</h2>
+      <p class="muted">Each chart is measured in years from its first person's birth. Every place on it is a sum of years the text states, and each chart stops where the text gives no stated link. The text gives whole years, so the scale counts stated years.</p>` +
+      list.map((c, ci) => chainSVG(c, ci)).join("");
+  }
+  function wireChains(list) {
+    const lay = list.map(layoutChain);
+    $("#view").querySelectorAll(".ch-el").forEach(el => {
+      const show = () => {
+        const c = list[+el.dataset.c], r = lay[+el.dataset.c][+el.dataset.r], mi = +el.dataset.m;
+        const from = r.born.from ? lay[+el.dataset.c].find(x => x.id === r.born.from) : null;
+        const born = from ? `born in year ${r.x0} of this chart: ${esc(from.name)}'s birth + ${stepsText(r.born.steps, c)}` : `born at the start of this chart`;
+        $("#chinfo-" + el.dataset.c).innerHTML = mi < 0
+          ? `<b>${esc(r.name)}</b>: ${born}.` + (r.life ? ` Lived ${chainSum(r.life)} years (${r.life.length > 1 ? stepsText(r.life, c) : stepsText(r.life, c).replace(/^\d+ \((.*)\)$/, "$1")}), to year ${r.x1}.` : " The length of his life is not stated.") + (r.end ? ` ${refLinks(r.end)}.` : "")
+          : `<b>${esc(r.marks[mi].label)}</b>: year ${r.marks[mi].x} of this chart, when ${esc(r.name)} was ${stepsText(r.marks[mi].steps, c)}.`;
+      };
+      el.addEventListener("mouseenter", show); el.addEventListener("focus", show); el.addEventListener("click", show);
+    });
+  }
+
   function viewSpans() {
     const groups = [...new Set((C.spans || []).map(s => s.group))];
+    const chains = (window.CHAINS || []).filter(c => c.books.includes(B));
     $("#view").innerHTML = `<h1>Time stated in ${esc(BOOK.name)}</h1>
-      <p class="muted">Lengths of time, ages, and dates that the text states, each with its verse. Each is shown on its own, without placing them on one scale.</p>` +
+      <p class="muted">Lengths of time, ages, and dates that the text states, each with its verse.</p>` + chainsHTML(chains) +
+      (chains.length ? `<h2>Every stated time</h2><p class="muted">Each shown on its own, without placing them on one scale.</p>` : "") +
       groups.map(g => {
         // Bars compare only entries with the same unit (days with days, months with months)
         const rows = C.spans.filter(s => s.group === g), maxOf = {};
         const unitKey = u => u.split(" ")[0].replace(/s$/, "");
         rows.forEach(s => { if (s.n) maxOf[unitKey(s.unit)] = Math.max(maxOf[unitKey(s.unit)] || 0, s.n); });
-        return `<h2>${esc(g)}</h2><div class="card"><div class="spans">${rows.map(s => {
+        return `<${chains.length ? "h3" : "h2"}>${esc(g)}</${chains.length ? "h3" : "h2"}><div class="card"><div class="spans">${rows.map(s => {
           const [ch, v] = s.ref.split(":");
           return `<div class="span-row"><span>${esc(s.label)}</span>` +
             (s.n ? `<div class="span-bar"><div class="bar" style="width:${(100 * s.n / maxOf[unitKey(s.unit)]).toFixed(1)}%"></div></div><b>${s.n} ${esc(s.unit)}</b>` : `<b class="span-date">${esc(s.quote)}</b>`) +
             `<a href="#/${B}/chapters/${ch}?v=${v}-${v}">${refStr(ch, v)}</a></div>`;
         }).join("")}</div></div>`;
       }).join("");
+    wireChains(chains);
   }
 
   function viewTimeline() {

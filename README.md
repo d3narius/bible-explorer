@@ -10,7 +10,8 @@ The earlier Judges-only site is still at https://d3narius.github.io/judges-explo
 
 - **Timeline**:
   - Judges: every period whose length the text states, placed one after another in book order. The scale counts stated years, not dates.
-  - Other books: lengths of time, ages, lifespans, and dates the text states, grouped and each shown on its own with its verse, because the text does not say how they line up. Bars compare only entries in the same unit.
+  - Lives drawn to scale, wherever the text states how they connect: Adam to Noah, Shem to Terah, Abraham to Jacob, and Joseph (Genesis); Aaron and Moses (Exodus, Numbers, Deuteronomy); and Caleb (Joshua). Every position is a sum of years the text states, such as a father's age when he begat a son, and hovering or tapping a bar shows the verses and the arithmetic. Each chart stops where the text gives no stated link, and says why: Shem's birth is "two years after the flood" without saying from its start or its end (Genesis 11:10); Terah begat Abram, Nahor, and Haran at seventy (11:26) without saying which was born then; Jacob's age at Joseph's birth is not stated.
+  - Other books, and below the charts: lengths of time, ages, lifespans, and dates the text states, grouped and each shown on its own with its verse. Bars compare only entries in the same unit.
 - **Characters**: people in each book, each with a short profile, a chart of where they appear by chapter, verse references, and a mind map of the passages they appear in. A person who is also in another book gets an "Also in" section with their references there (see [Cross-book links](#cross-book-links)).
 - **Word frequency** for a whole book or any chapter, shown as a word cloud and a top-25 list. Options to hide common words, merge plurals, and show the words most distinctive to a chapter. Click a word to see every verse that uses it.
 - **Chapter maps** linking each chapter's incidents, people, places, and neighboring chapters, with the full chapter text below.
@@ -36,6 +37,7 @@ The KJV prints the divine name in capitals, LORD, and keeps it distinct from Lor
 | `data/<book>_kjv.js` | KJV text of the book, verse by verse |
 | `data/curated_<book>.js` | Characters, incidents, places, timeline, and chapter summaries for the book |
 | `data/links.js` | The same person in more than one book, with the matching wording from each |
+| `data/chains.js` | Lives drawn to scale: each person's place as a sum of stated years, with the verse and words for each number |
 
 ## Run locally
 
@@ -74,4 +76,4 @@ A shared name alone is not enough:
 ## Sources and notes
 
 - Scripture text: King James Version (Authorized Version), public domain outside the United Kingdom. Text taken from [gratis.bible](https://gratis.bible/en/kjv/), which has no section headings or footnotes. A sample of Joshua and Judges was compared with the earlier christianity.com text: the words matched in every verse, and the only differences were LORD printed in capitals.
-- Character profiles, incident summaries, chapter summaries, and timeline entries are paraphrases of the KJV text written for this site. Each statement cites the verse it comes from, and nothing is included that the text does not state. Every timeline entry quotes the words of its verse, and the stated number is checked against those words.
+- Character profiles, incident summaries, chapter summaries, and timeline entries are paraphrases of the KJV text written for this site. Each statement cites the verse it comes from, and nothing is included that the text does not state. Every timeline entry and every step in a scaled chart quotes the words of its verse, and the stated number is checked against those words.
