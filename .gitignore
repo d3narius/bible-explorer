@@ -1,0 +1,4 @@
+# Local source: NKJV text and build scripts. Never publish.
+/dev/
+/.claude/
+.DS_Store
