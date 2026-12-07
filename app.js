@@ -134,13 +134,16 @@
   function viewSpans() {
     const groups = [...new Set((C.spans || []).map(s => s.group))];
     $("#view").innerHTML = `<h1>Time stated in ${esc(BOOK.name)}</h1>
-      <p class="muted">Every length of time, age, and date the text states, with its verse. Each is shown on its own, because the text does not say how they line up.</p>` +
+      <p class="muted">Lengths of time, ages, and dates that the text states, each with its verse. Each is shown on its own, without placing them on one scale.</p>` +
       groups.map(g => {
-        const rows = C.spans.filter(s => s.group === g), max = Math.max(...rows.map(s => s.n || 0));
+        // Bars compare only entries with the same unit (days with days, months with months)
+        const rows = C.spans.filter(s => s.group === g), maxOf = {};
+        const unitKey = u => u.split(" ")[0].replace(/s$/, "");
+        rows.forEach(s => { if (s.n) maxOf[unitKey(s.unit)] = Math.max(maxOf[unitKey(s.unit)] || 0, s.n); });
         return `<h2>${esc(g)}</h2><div class="card"><div class="spans">${rows.map(s => {
           const [ch, v] = s.ref.split(":");
           return `<div class="span-row"><span>${esc(s.label)}</span>` +
-            (s.n ? `<div class="span-bar"><div class="bar" style="width:${(100 * s.n / max).toFixed(1)}%"></div></div><b>${s.n} ${esc(s.unit)}</b>` : `<b class="span-date">${esc(s.quote)}</b>`) +
+            (s.n ? `<div class="span-bar"><div class="bar" style="width:${(100 * s.n / maxOf[unitKey(s.unit)]).toFixed(1)}%"></div></div><b>${s.n} ${esc(s.unit)}</b>` : `<b class="span-date">${esc(s.quote)}</b>`) +
             `<a href="#/${B}/chapters/${ch}?v=${v}-${v}">${refStr(ch, v)}</a></div>`;
         }).join("")}</div></div>`;
       }).join("");
@@ -269,16 +272,26 @@
   // word frequency
   const STOP = new Set(("a about after again all also am an and any are as at be because been before being both but by came can could did do does down for from had has have he her here him his how i if in into is it its me more my no nor not now of off on one only or other our out over said she shall so some such than that the their them then there these they this those through to too under unto up upon us was we were what when where which who whom why will with would you your yet thus went come came go thee thou thy thine ye hath hast shalt wilt art doth didst saith").split(/\s+/));
   const wcCache = {};
+  // Words printed in capitals in the KJV (LORD, GOD) are separate words from Lord and God
+  const isCaps = w => { const l = w.replace(/[^A-Za-z]/g, ""); return l.length > 1 && l === l.toUpperCase(); };
+  function finder(pat, term) {
+    const caps = isCaps(term), re = new RegExp(pat, caps ? "g" : "gi"), ok = m => caps || !isCaps(m);
+    return {
+      test: t => [...t.matchAll(re)].some(m => ok(m[0])),
+      mark: h => h.replace(re, m => (ok(m) ? `<mark>${m}</mark>` : m))
+    };
+  }
   function wordCounts(chs, stop, merge) {
     const key = chs.join(",") + (stop ? "s" : "a") + (merge ? "m" : "");
     if (wcCache[key]) return wcCache[key];
     const m = {}; let total = 0;
     chs.forEach(n => V[n - 1].verses.forEach(x => {
-      x.t.toLowerCase().replace(/['’]s\b/g, "").replace(/[^a-z'\- ]+/g, " ").split(/\s+/).forEach(w => {
+      x.t.replace(/['’][sS]\b/g, "").replace(/[^A-Za-z'\- ]+/g, " ").split(/\s+/).forEach(w => {
         w = w.replace(/^['\-]+|['\-]+$/g, "");
         if (w.length < 2) return;
+        if (!isCaps(w)) w = w.toLowerCase();
         total++;
-        if (stop && STOP.has(w)) return;
+        if (stop && STOP.has(w.toLowerCase())) return;
         m[w] = (m[w] || 0) + 1;
       });
     }));
@@ -363,10 +376,10 @@
   }
   function showWord(w) {
     const chs = ($("#view").dataset.scope || "").split(",").map(Number).filter(Boolean);
-    const pat = wordPattern(w), re = new RegExp(pat, "i");
-    const hits = ALL.filter(x => chs.includes(x.ch) && re.test(x.t));
+    const f = finder(wordPattern(w), w);
+    const hits = ALL.filter(x => chs.includes(x.ch) && f.test(x.t));
     $("#hits").innerHTML = `<h2>“${esc(w)}” in ${hits.length} verse${hits.length === 1 ? "" : "s"}</h2><div class="card">` +
-      hits.slice(0, 60).map(x => `<div class="hit"><b><a href="#/${B}/chapters/${x.ch}?v=${x.v}-${x.v}">${x.ch}:${x.v}</a></b>${esc(x.t).replace(new RegExp("(" + pat + ")", "gi"), "<mark>$1</mark>")}</div>`).join("") +
+      hits.slice(0, 60).map(x => `<div class="hit"><b><a href="#/${B}/chapters/${x.ch}?v=${x.v}-${x.v}">${x.ch}:${x.v}</a></b>${f.mark(esc(x.t))}</div>`).join("") +
       (hits.length > 60 ? `<p class="muted">Showing 60 of ${hits.length}.</p>` : "") + "</div>";
     $("#hits").scrollIntoView({ behavior: "smooth", block: "start" });
   }
@@ -419,17 +432,19 @@
   // search
   function hiTerms(text, terms) {
     let h = esc(text);
-    terms.forEach(t => { h = h.replace(new RegExp("\\b(" + rx(esc(t)) + ")\\b", "gi"), "<mark>$1</mark>"); });
+    terms.forEach(t => { h = finder("\\b" + rx(esc(t)) + "\\b", t).mark(h); });
     return h;
   }
   function searchAll(q) {
-    const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+    const terms = q.split(/\s+/).filter(Boolean);
     const lq = q.toLowerCase();
     const chars = C.characters.filter(c => (c.name + " " + c.aliases.join(" ")).toLowerCase().includes(lq) || (terms.length === 1 && c.role.toLowerCase().includes(lq)));
     const places = PLACES.filter(p => p.name.toLowerCase().includes(lq));
-    const res = terms.map(w => new RegExp("\\b" + rx(w) + "\\b", "i"));
-    const verses = ALL.filter(x => res.every(r => r.test(x.t)));
-    return { terms, chars, places, verses };
+    const fs = terms.map(w => finder("\\b" + rx(w) + "\\b", w));
+    const verses = ALL.filter(x => fs.every(f => f.test(x.t)));
+    // Point out a capitals form (LORD) that this search leaves out
+    const capsForms = terms.filter(w => !isCaps(w)).map(w => w.toUpperCase()).filter(W => ALL.some(x => finder("\\b" + rx(W) + "\\b", W).test(x.t)));
+    return { terms, chars, places, verses, capsForms };
   }
   function viewSearch(q) {
     if (!q) { $("#view").innerHTML = "<h1>Search</h1><p class='muted'>Type in the search bar above.</p>"; return; }
@@ -437,6 +452,7 @@
     $("#q").value = q;
     $("#view").innerHTML = `<h1>Search: “${esc(q)}”</h1>
       <p class="muted">${r.chars.length} characters · ${r.places.length} places · ${r.verses.length} verses</p>
+      ${r.capsForms.length ? `<p class="muted">The text also prints ${r.capsForms.map(W => `<a href="#/${B}/search/${encodeURIComponent(W)}">${esc(W)}</a>`).join(", ")} in capitals; that is counted as a separate word. Search for it in capitals to see those verses.</p>` : ""}
       ${r.chars.length ? `<h2>Characters</h2><div class="grid">${r.chars.map(c => `<a class="tile" href="#/${B}/characters/${c.id}"><b>${esc(c.name)}</b><span>${esc(c.role)} · ${charRefs(c)}</span></a>`).join("")}</div>` : ""}
       ${r.places.length ? `<h2>Places</h2><div class="chips">${r.places.map(p => `<span class="chip" data-act="place" data-arg="${esc(p.name)}">${esc(p.name)} · ${p.total}</span>`).join("")}</div>` : ""}
       <h2>Verses</h2><div class="card">${r.verses.slice(0, 100).map(x => `<div class="hit"><b><a href="#/${B}/chapters/${x.ch}?v=${x.v}-${x.v}">${x.ch}:${x.v}</a></b>${hiTerms(x.t, r.terms)}</div>`).join("") || '<span class="muted">No verses match.</span>'}
