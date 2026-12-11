@@ -120,5 +120,63 @@ window.LINKS = [
     { book: "deuteronomy", ref: "11:6", quote: "Dathan and Abiram, the sons of Eliab" } ] },
   { ids: { numbers: "zelophehad", joshua: "zelophehad" }, evidence: [
     { book: "numbers", ref: "27:1", quote: "the daughters of Zelophehad, the son of Hepher" },
-    { book: "joshua", ref: "17:3", quote: "Zelophehad, the son of Hepher" } ] }
+    { book: "joshua", ref: "17:3", quote: "Zelophehad, the son of Hepher" } ] },
+  { ids: { genesis: "abraham", acts: "abraham" }, evidence: [
+    { book: "genesis", ref: "12:1", quote: "Get thee out of thy country, and from thy kindred" },
+    { book: "acts", ref: "7:3", quote: "Get thee out of thy country, and from thy kindred" } ] },
+  { ids: { genesis: "joseph", acts: "joseph" }, evidence: [
+    { book: "genesis", ref: "45:4", quote: "I am Joseph your brother, whom ye sold into Egypt" },
+    { book: "acts", ref: "7:9", quote: "sold Joseph into Egypt" } ] },
+  { ids: { exodus: "moses", acts: "moses" }, evidence: [
+    { book: "exodus", ref: "3:6", quote: "the God of Abraham, the God of Isaac, and the God of Jacob" },
+    { book: "acts", ref: "7:32", quote: "the God of Abraham, and the God of Isaac, and the God of Jacob" } ] },
+  { ids: { exodus: "aaron", acts: "aaron" }, evidence: [
+    { book: "exodus", ref: "32:1", quote: "make us gods, which shall go before us" },
+    { book: "acts", ref: "7:40", quote: "Make us gods to go before us" } ] },
+  { ids: { acts: "moses", hebrews: "moses" }, evidence: [
+    { book: "acts", ref: "7:21", quote: "Pharaoh's daughter took him up" },
+    { book: "hebrews", ref: "11:24", quote: "refused to be called the son of Pharaoh's daughter" } ] },
+  { ids: { acts: "jesus", hebrews: "jesus" }, evidence: [
+    { book: "acts", ref: "3:15", quote: "whom God hath raised from the dead" },
+    { book: "hebrews", ref: "13:20", quote: "brought again from the dead our Lord Jesus" } ] },
+  { ids: { exodus: "moses", hebrews: "moses" }, evidence: [
+    { book: "exodus", ref: "25:40", quote: "which was shewed thee in the mount" },
+    { book: "hebrews", ref: "8:5", quote: "the pattern shewed to thee in the mount" } ] },
+  { ids: { numbers: "moses", hebrews: "moses" }, evidence: [
+    { book: "numbers", ref: "12:7", quote: "who is faithful in all mine house" },
+    { book: "hebrews", ref: "3:5", quote: "Moses verily was faithful in all his house" } ] },
+  { ids: { numbers: "aaron", hebrews: "aaron" }, evidence: [
+    { book: "numbers", ref: "17:8", quote: "the rod of Aaron for the house of Levi was budded" },
+    { book: "hebrews", ref: "9:4", quote: "Aaron's rod that budded" } ] },
+  { ids: { genesis: "melchizedek", hebrews: "melchisedec" }, evidence: [
+    { book: "genesis", ref: "14:18", quote: "king of Salem" },
+    { book: "genesis", ref: "14:18", quote: "the priest of the most high God" },
+    { book: "hebrews", ref: "7:1", quote: "king of Salem, priest of the most high God" } ] },
+  { ids: { genesis: "abraham", hebrews: "abraham" }, evidence: [
+    { book: "genesis", ref: "21:12", quote: "in Isaac shall thy seed be called" },
+    { book: "hebrews", ref: "11:18", quote: "in Isaac shall thy seed be called" } ] },
+  { ids: { genesis: "isaac", hebrews: "isaac" }, evidence: [
+    { book: "genesis", ref: "21:12", quote: "in Isaac shall thy seed be called" },
+    { book: "hebrews", ref: "11:18", quote: "in Isaac shall thy seed be called" } ] },
+  { ids: { genesis: "esau", hebrews: "esau" }, evidence: [
+    { book: "genesis", ref: "25:33", quote: "he sold his birthright unto Jacob" },
+    { book: "hebrews", ref: "12:16", quote: "Esau, who for one morsel of meat sold his birthright" } ] },
+  { ids: { genesis: "abel", hebrews: "abel" }, evidence: [
+    { book: "genesis", ref: "4:4", quote: "the LORD had respect unto Abel and to his offering" },
+    { book: "hebrews", ref: "11:4", quote: "Abel offered unto God a more excellent sacrifice than Cain" } ] },
+  { ids: { genesis: "enoch", hebrews: "enoch" }, evidence: [
+    { book: "genesis", ref: "5:24", quote: "he was not; for God took him" },
+    { book: "hebrews", ref: "11:5", quote: "was not found, because God had translated him" } ] },
+  { ids: { genesis: "noah", hebrews: "noah" }, evidence: [
+    { book: "genesis", ref: "7:1", quote: "Come thou and all thy house into the ark" },
+    { book: "hebrews", ref: "11:7", quote: "prepared an ark to the saving of his house" } ] },
+  { ids: { genesis: "sarah", hebrews: "sara" }, evidence: [
+    { book: "genesis", ref: "21:2", quote: "Sarah conceived, and bare Abraham a son in his old age" },
+    { book: "hebrews", ref: "11:11", quote: "was delivered of a child when she was past age" } ] },
+  { ids: { genesis: "joseph", hebrews: "joseph" }, evidence: [
+    { book: "genesis", ref: "50:25", quote: "ye shall carry up my bones from hence" },
+    { book: "hebrews", ref: "11:22", quote: "gave commandment concerning his bones" } ] },
+  { ids: { joshua: "rahab", hebrews: "rahab" }, evidence: [
+    { book: "joshua", ref: "6:25", quote: "Rahab the harlot" },
+    { book: "hebrews", ref: "11:31", quote: "the harlot Rahab" } ] }
 ];

@@ -1,6 +1,6 @@
 # Bible explorer
 
-An interactive study site for books of the Bible, using the King James Version text. It covers Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, and Judges. Pick a book from the menu at the top.
+An interactive study site for books of the Bible, using the King James Version text. It covers Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, and Judges from the Old Testament, and Acts and Hebrews from the New Testament. Pick a book from the menu at the top.
 
 **Live site:** https://d3narius.github.io/bible-explorer/
 
@@ -10,9 +10,9 @@ The earlier Judges-only site is still at https://d3narius.github.io/judges-explo
 
 - **Timeline**:
   - Judges: every period whose length the text states, placed one after another in book order. The scale counts stated years, not dates.
-  - Lives drawn to scale, wherever the text states how they connect: Adam to Noah, Shem to Terah, Abraham to Jacob, and Joseph (Genesis); Aaron and Moses (Exodus, Numbers, Deuteronomy); and Caleb (Joshua). Every position is a sum of years the text states, such as a father's age when he begat a son, and hovering or tapping a bar shows the verses and the arithmetic. Each chart stops where the text gives no stated link, and says why: Shem's birth is "two years after the flood" without saying from its start or its end (Genesis 11:10); Terah begat Abram, Nahor, and Haran at seventy (11:26) without saying which was born then; Jacob's age at Joseph's birth is not stated.
+  - Lives drawn to scale, wherever the text states how they connect: Adam to Noah, Shem to Terah, Abraham to Jacob, and Joseph (Genesis); Aaron and Moses (Exodus, Numbers, Deuteronomy); Caleb (Joshua); and Moses in Stephen's words (Acts 7:23, 7:30). Every position is a sum of years the text states, such as a father's age when he begat a son, and hovering or tapping a bar shows the verses and the arithmetic. Each chart stops where the text gives no stated link, and says why: Shem's birth is "two years after the flood" without saying from its start or its end (Genesis 11:10); Terah begat Abram, Nahor, and Haran at seventy (11:26) without saying which was born then; Jacob's age at Joseph's birth is not stated.
   - Other books, and below the charts: lengths of time, ages, lifespans, and dates the text states, grouped and each shown on its own with its verse. Bars compare only entries in the same unit.
-- **Characters**: people in each book, each with a short profile, a chart of where they appear by chapter, verse references, and a mind map of the passages they appear in. A person who is also in another book gets an "Also in" section with their references there (see [Cross-book links](#cross-book-links)).
+- **Characters**: people in each book (in Hebrews, the people it names; their profiles say what Hebrews says of them), each with a short profile, a chart of where they appear by chapter, verse references, and a mind map of the passages they appear in. A person who is also in another book gets an "Also in" section with their references there (see [Cross-book links](#cross-book-links)).
 - **Word frequency** for a whole book or any chapter, shown as a word cloud and a top-25 list. Options to hide common words, merge plurals, and show the words most distinctive to a chapter. Click a word to see every verse that uses it.
 - **Chapter maps** linking each chapter's incidents, people, places, and neighboring chapters, with the full chapter text below.
 - **Search** across the current book's verses (whole-word matching), characters, and places.
@@ -67,11 +67,20 @@ A character is linked across two books only when both books describe them in the
 | Dathan and Abiram | Numbers–Deuteronomy |
 | Daughters of Zelophehad | Numbers–Joshua |
 | Othniel, Achsah | Joshua–Judges |
+| Moses (New Testament) | Exodus–Acts, Exodus–Hebrews, Numbers–Hebrews, Acts–Hebrews |
+| Aaron (New Testament) | Exodus–Acts, Numbers–Hebrews |
+| Abraham | Genesis–Acts, Genesis–Hebrews |
+| Joseph | Genesis–Acts, Genesis–Hebrews |
+| Jesus | Acts–Hebrews |
+| Melchizedek (Melchisedec in Hebrews), Isaac, Esau, Abel, Enoch, Noah, Sarah (Sara in Hebrews) | Genesis–Hebrews |
+| Rahab | Joshua–Hebrews |
 
 A shared name alone is not enough:
 
 - Jabin stays unlinked: Joshua 11:1 has "Jabin king of Hazor" and Judges 4:2 has "Jabin king of Canaan, that reigned in Hazor", but neither book says they are the same man.
 - Within Genesis and Exodus, people who share a name or title are kept apart unless the text joins them: the two men called Enoch and the two called Lamech, Abimelech of Gerar in Abraham's day and in Isaac's, the Pharaoh of Abram's day and of Joseph's, and the king of Egypt of Exodus 1–2 (who dies in 2:23) and the Pharaoh of the plagues. Moses' sister in Exodus 2:4 is not named, so she is not joined to Miriam, and Reuel (Exodus 2:18) is not joined to Jethro (Exodus 3:1).
+- In Acts, people who share a name are kept apart unless the text joins them: the three men called Ananias (5:1, 9:10, 23:2), Philip one of the seven (6:5, 21:8) and Philip who preached in Samaria (8:5), James the brother of John (12:2) and the James of 15:13 and 21:18, the Agabus of 11:28 and of 21:10, Herod the king (12:1), and Gamaliel (5:34 and 22:3). Saul and Paul are one person, as 13:9 states ("Saul, (who also is called Paul,)").
+- Timotheus (Acts 16:1) and "our brother Timothy" (Hebrews 13:23) are not linked: the names are spelled differently and neither book describes him in matching words.
 
 ## Sources and notes
 

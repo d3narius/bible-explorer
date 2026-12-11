@@ -30,7 +30,8 @@
     C.incidents.forEach(i => { INC[i.id] = i; i.chars.forEach(id => CH[id].incidents.push(i)); });
     C.characters.forEach(c => {
       if (c.aliases.length) {
-        const re = new RegExp("\\b(" + c.aliases.map(rx).join("|") + ")\\b", "gi");
+        // A character may give its own name pattern, to leave out another person of the same name
+        const re = new RegExp(c.re || "\\b(" + c.aliases.map(rx).join("|") + ")\\b", "gi");
         ALL.forEach(x => { const m = x.t.match(re); if (m) c.mentions[x.ch] = (c.mentions[x.ch] || 0) + m.length; });
       }
       c.incidents.forEach(i => { if (!c.aliases.length) c.mentions[i.ch] = (c.mentions[i.ch] || 0) + 1; });

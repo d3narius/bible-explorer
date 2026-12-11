@@ -88,5 +88,14 @@ window.CHAINS = [
           { label: "Moses sends Caleb from Kadeshbarnea to espy out the land", steps: [{ n: 40, ref: "14:7", quote: "Forty years old was I" }] },
           { label: "Caleb asks Joshua for the mountain of the Anakims", steps: [{ n: 85, ref: "14:10", quote: "fourscore and five years old" }] }
         ] }
+    ] },
+  { id: "moses-acts", books: ["acts"], title: "Moses (in Stephen's words)",
+    note: "Measured from Moses' birth, from Stephen's speech. Acts does not state Moses' age at death, so there is no bar for his life; the forty years in the wilderness (7:36) are not placed, because the speech does not say when they began.",
+    people: [
+      { id: "moses", name: "Moses", char: "moses", born: { steps: [] },
+        marks: [
+          { label: "It came into his heart to visit his brethren", steps: [{ n: 40, ref: "7:23", quote: "full forty years old" }] },
+          { label: "An angel of the Lord appears to him in the wilderness of mount Sina", steps: [{ n: 40, ref: "7:23", quote: "full forty years old" }, { n: 40, ref: "7:30", quote: "when forty years were expired" }] }
+        ] }
     ] }
 ];
