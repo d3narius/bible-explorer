@@ -572,5 +572,51 @@ window.LINKS = [
     { book: "numbers", ref: "21:9", quote: "Moses made a serpent of brass, and put it upon a pole" } ] },
   { ids: { john: "jacob", genesis: "jacob" }, evidence: [
     { book: "john", ref: "4:5", quote: "the parcel of ground that Jacob gave to his son Joseph" },
-    { book: "genesis", ref: "48:22", quote: "I have given to thee one portion above thy brethren" } ] }
+    { book: "genesis", ref: "48:22", quote: "I have given to thee one portion above thy brethren" } ] },
+  { ids: { romans: "abraham", genesis: "abraham" }, evidence: [
+    { book: "romans", ref: "4:3", quote: "Abraham believed God, and it was counted unto him for righteousness" },
+    { book: "genesis", ref: "15:6", quote: "he believed in the LORD; and he counted it to him for righteousness" } ] },
+  { ids: { romans: "abraham", hebrews: "abraham" }, evidence: [
+    { book: "romans", ref: "9:7", quote: "In Isaac shall thy seed be called" },
+    { book: "hebrews", ref: "11:18", quote: "in Isaac shall thy seed be called" } ] },
+  { ids: { romans: "isaac", genesis: "isaac" }, evidence: [
+    { book: "romans", ref: "9:7", quote: "In Isaac shall thy seed be called" },
+    { book: "genesis", ref: "21:12", quote: "in Isaac shall thy seed be called" } ] },
+  { ids: { romans: "isaac", hebrews: "isaac" }, evidence: [
+    { book: "romans", ref: "9:7", quote: "In Isaac shall thy seed be called" },
+    { book: "hebrews", ref: "11:18", quote: "in Isaac shall thy seed be called" } ] },
+  { ids: { romans: "sara", genesis: "sarah" }, evidence: [
+    { book: "romans", ref: "9:9", quote: "Sara shall have a son" },
+    { book: "genesis", ref: "18:10", quote: "Sarah thy wife shall have a son" } ] },
+  { ids: { romans: "sara", hebrews: "sara" }, evidence: [
+    { book: "romans", ref: "4:19", quote: "the deadness of Sara's womb" },
+    { book: "hebrews", ref: "11:11", quote: "Sara herself received strength to conceive seed" } ] },
+  { ids: { romans: "rebecca", genesis: "rebekah" }, evidence: [
+    { book: "romans", ref: "9:12", quote: "The elder shall serve the younger" },
+    { book: "genesis", ref: "25:23", quote: "the elder shall serve the younger" } ] },
+  { ids: { romans: "jacob", genesis: "jacob" }, evidence: [
+    { book: "romans", ref: "9:12", quote: "The elder shall serve the younger" },
+    { book: "genesis", ref: "25:23", quote: "the elder shall serve the younger" } ] },
+  { ids: { romans: "esau", genesis: "esau" }, evidence: [
+    { book: "romans", ref: "9:12", quote: "The elder shall serve the younger" },
+    { book: "genesis", ref: "25:23", quote: "the elder shall serve the younger" } ] },
+  { ids: { romans: "moses", exodus: "moses" }, evidence: [
+    { book: "romans", ref: "9:15", quote: "he saith to Moses, I will have mercy on whom I will have mercy" },
+    { book: "exodus", ref: "33:19", quote: "will shew mercy on whom I will shew mercy" } ] },
+  { ids: { romans: "pharaoh", exodus: "pharaoh-exodus" }, evidence: [
+    { book: "romans", ref: "9:17", quote: "for this same purpose have I raised thee up, that I might shew my power in thee" },
+    { book: "exodus", ref: "9:16", quote: "for this cause have I raised thee up, for to shew in thee my power" } ] },
+  { ids: { romans: "david", john: "david" }, evidence: [
+    { book: "romans", ref: "1:3", quote: "the seed of David" },
+    { book: "john", ref: "7:42", quote: "the seed of David" } ] },
+  { ids: { romans: "aquila-priscilla", acts: "aquila-priscilla" }, evidence: [
+    { book: "romans", ref: "16:3", quote: "Priscilla and Aquila" },
+    { book: "acts", ref: "18:26", quote: "Aquila and Priscilla" } ] },
+  { ids: { romans: "paul", acts: "paul" }, evidence: [
+    { book: "romans", ref: "15:26", quote: "Macedonia and Achaia" },
+    { book: "romans", ref: "15:25", quote: "now I go unto Jerusalem" },
+    { book: "acts", ref: "19:21", quote: "when he had passed through Macedonia and Achaia, to go to Jerusalem" } ] },
+  { ids: { romans: "jesus", acts: "jesus" }, evidence: [
+    { book: "romans", ref: "1:4", quote: "by the resurrection from the dead" },
+    { book: "acts", ref: "4:2", quote: "the resurrection from the dead" } ] }
 ];
