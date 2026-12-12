@@ -1306,5 +1306,23 @@ window.LINKS = [
     { book: "daniel", ref: "9:2", quote: "the word of the LORD came to Jeremiah the prophet, that he would accomplish seventy years" } ] },
   { ids: { "ezra": "cyrus", "daniel": "cyrus" }, evidence: [
     { book: "ezra", ref: "1:1", quote: "Cyrus king of Persia" },
-    { book: "daniel", ref: "10:1", quote: "Cyrus king of Persia" } ] }
+    { book: "daniel", ref: "10:1", quote: "Cyrus king of Persia" } ] },
+  { ids: { "joel": "joel", "acts": "joel" }, evidence: [
+    { book: "joel", ref: "2:28", quote: "I will pour out my spirit upon all flesh; and your sons and your daughters shall prophesy" },
+    { book: "acts", ref: "2:16", quote: "this is that which was spoken by the prophet Joel" } ] },
+  { ids: { "genesis": "jacob", "hosea": "jacob" }, evidence: [
+    { book: "genesis", ref: "25:26", quote: "his hand took hold on Esau's heel; and his name was called Jacob" },
+    { book: "hosea", ref: "12:3", quote: "He took his brother by the heel in the womb" } ] },
+  { ids: { "2kings": "jeroboam-joash", "hosea": "jeroboam" }, evidence: [
+    { book: "2kings", ref: "14:23", quote: "Jeroboam the son of Joash king of Israel" },
+    { book: "hosea", ref: "1:1", quote: "Jeroboam the son of Joash, king of Israel" } ] },
+  { ids: { "2kings": "jonah", "jonah": "jonah" }, evidence: [
+    { book: "2kings", ref: "14:25", quote: "Jonah, the son of Amittai, the prophet" },
+    { book: "jonah", ref: "1:1", quote: "Jonah the son of Amittai" } ] },
+  { ids: { "2kings": "jeroboam-joash", "amos": "jeroboam" }, evidence: [
+    { book: "2kings", ref: "14:23", quote: "Jeroboam the son of Joash king of Israel" },
+    { book: "amos", ref: "1:1", quote: "Jeroboam the son of Joash king of Israel" } ] },
+  { ids: { "hosea": "jeroboam", "amos": "jeroboam" }, evidence: [
+    { book: "hosea", ref: "1:1", quote: "in the days of Jeroboam the son of Joash, king of Israel" },
+    { book: "amos", ref: "1:1", quote: "in the days of Jeroboam the son of Joash king of Israel" } ] }
 ];

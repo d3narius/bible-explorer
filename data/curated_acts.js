@@ -33,6 +33,8 @@
   ],
 
   characters: [
+    { id: "joel", name: "The prophet Joel", aliases: ["Joel"], role: "Named by Peter (2:16)",
+      summary: "But this is that which was spoken by the prophet Joel; And it shall come to pass in the last days, saith God, I will pour out of my Spirit upon all flesh (2:16–17)." },
     { id: "jesus", name: "Jesus", aliases: ["Jesus"], role: "Taken up into heaven (1:9–11)",
       summary: "He shews himself alive after his passion, being seen of the apostles forty days (1:3). He tells them, ye shall be witnesses unto me both in Jerusalem, and in all Judaea, and in Samaria, and unto the uttermost part of the earth (1:8). He is taken up, and a cloud receives him out of their sight (1:9). Two men in white apparel say, this same Jesus shall so come in like manner (1:10–11). Peter preaches that God raised him up (2:24, 2:32)." },
     { id: "peter", name: "Peter", aliases: ["Peter"], role: "Stands up in the midst of the disciples (1:15)",
@@ -148,7 +150,7 @@
     { id: "a002", title: "In an upper room", ch: 1, v1: 12, v2: 14, chars: ["peter"], summary: "The apostles return from Olivet to an upper room and continue with one accord in prayer, with the women, and Mary the mother of Jesus, and with his brethren." },
     { id: "a003", title: "Matthias chosen", ch: 1, v1: 15, v2: 26, chars: ["peter", "judas", "matthias"], summary: "Peter speaks of Judas, who purchased a field with the reward of iniquity. Two are appointed; they pray and give forth their lots, and the lot falls upon Matthias." },
     { id: "a004", title: "The day of Pentecost", ch: 2, v1: 1, v2: 13, chars: [], summary: "A sound from heaven as of a rushing mighty wind, and cloven tongues like as of fire. They are filled with the Holy Ghost and speak with other tongues, and every man hears them in his own language. Others say, These men are full of new wine." },
-    { id: "a005", title: "Peter's sermon", ch: 2, v1: 14, v2: 36, chars: ["peter", "jesus"], summary: "Peter says, these are not drunken; this is that which was spoken by the prophet Joel. Jesus of Nazareth, whom ye crucified, God hath raised up. God hath made that same Jesus both Lord and Christ." },
+    { id: "a005", title: "Peter's sermon", ch: 2, v1: 14, v2: 36, chars: ["peter", "jesus", "joel"], summary: "Peter says, these are not drunken; this is that which was spoken by the prophet Joel. Jesus of Nazareth, whom ye crucified, God hath raised up. God hath made that same Jesus both Lord and Christ." },
     { id: "a006", title: "Three thousand added", ch: 2, v1: 37, v2: 47, chars: ["peter"], summary: "They are pricked in their heart. Peter says, Repent, and be baptized. About three thousand souls are added. They continue in the apostles' doctrine, breaking of bread, and prayers, and have all things common." },
     { id: "a007", title: "The lame man healed", ch: 3, v1: 1, v2: 11, chars: ["peter", "john", "lame-man"], summary: "At the gate called Beautiful Peter says, Silver and gold have I none; In the name of Jesus Christ of Nazareth rise up and walk. The man leaps up and walks into the temple, praising God." },
     { id: "a008", title: "Peter in Solomon's porch", ch: 3, v1: 12, v2: 26, chars: ["peter", "jesus", "moses"], summary: "Peter says the God of Abraham hath glorified his Son Jesus, whom ye denied; his name hath made this man strong. Repent ye therefore. Moses truly said, A prophet shall the Lord your God raise up unto you." },
