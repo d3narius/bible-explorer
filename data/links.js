@@ -706,5 +706,65 @@ window.LINKS = [
     { book: "1corinthians", ref: "4:17", quote: "Timotheus, who is my beloved son" } ] },
   { ids: { "philippians": "timotheus", "colossians": "timotheus" }, evidence: [
     { book: "philippians", ref: "1:1", quote: "Paul and Timotheus" },
-    { book: "colossians", ref: "1:1", quote: "Paul, an apostle of Jesus Christ by the will of God, and Timotheus our brother" } ] }
+    { book: "colossians", ref: "1:1", quote: "Paul, an apostle of Jesus Christ by the will of God, and Timotheus our brother" } ] },
+  { ids: { "1thessalonians": "paul", "2thessalonians": "paul" }, evidence: [
+    { book: "1thessalonians", ref: "1:1", quote: "Paul, and Silvanus, and Timotheus" },
+    { book: "2thessalonians", ref: "1:1", quote: "Paul, and Silvanus, and Timotheus" } ] },
+  { ids: { "1thessalonians": "silvanus", "2thessalonians": "silvanus" }, evidence: [
+    { book: "1thessalonians", ref: "1:1", quote: "Paul, and Silvanus, and Timotheus" },
+    { book: "2thessalonians", ref: "1:1", quote: "Paul, and Silvanus, and Timotheus" } ] },
+  { ids: { "1thessalonians": "timotheus", "2thessalonians": "timotheus" }, evidence: [
+    { book: "1thessalonians", ref: "1:1", quote: "Paul, and Silvanus, and Timotheus" },
+    { book: "2thessalonians", ref: "1:1", quote: "Paul, and Silvanus, and Timotheus" } ] },
+  { ids: { "1thessalonians": "silvanus", "2corinthians": "silvanus" }, evidence: [
+    { book: "1thessalonians", ref: "1:1", quote: "Paul, and Silvanus, and Timotheus" },
+    { book: "2corinthians", ref: "1:19", quote: "me and Silvanus and Timotheus" } ] },
+  { ids: { "1thessalonians": "timotheus", "2corinthians": "timotheus" }, evidence: [
+    { book: "1thessalonians", ref: "1:1", quote: "Paul, and Silvanus, and Timotheus" },
+    { book: "2corinthians", ref: "1:19", quote: "me and Silvanus and Timotheus" } ] },
+  { ids: { "1thessalonians": "paul", "acts": "paul" }, evidence: [
+    { book: "1thessalonians", ref: "3:1", quote: "left at Athens alone" },
+    { book: "acts", ref: "17:15", quote: "brought him unto Athens" } ] },
+  { ids: { "1timothy": "timothy", "2timothy": "timothy" }, evidence: [
+    { book: "1timothy", ref: "1:2", quote: "Unto Timothy, my own son in the faith" },
+    { book: "2timothy", ref: "1:2", quote: "To Timothy, my dearly beloved son" } ] },
+  { ids: { "philemon": "timothy", "2corinthians": "timothy" }, evidence: [
+    { book: "philemon", ref: "1:1", quote: "Timothy our brother" },
+    { book: "2corinthians", ref: "1:1", quote: "Timothy our brother" } ] },
+  { ids: { "philemon": "timothy", "hebrews": "timothy" }, evidence: [
+    { book: "philemon", ref: "1:1", quote: "Timothy our brother" },
+    { book: "hebrews", ref: "13:23", quote: "our brother Timothy" } ] },
+  { ids: { "2timothy": "paul", "2corinthians": "paul" }, evidence: [
+    { book: "2timothy", ref: "1:1", quote: "Paul, an apostle of Jesus Christ by the will of God" },
+    { book: "2corinthians", ref: "1:1", quote: "Paul, an apostle of Jesus Christ by the will of God" } ] },
+  { ids: { "philemon": "paul", "ephesians": "paul" }, evidence: [
+    { book: "philemon", ref: "1:1", quote: "Paul, a prisoner of Jesus Christ" },
+    { book: "ephesians", ref: "3:1", quote: "I Paul, the prisoner of Jesus Christ" } ] },
+  { ids: { "1timothy": "adam", "genesis": "adam" }, evidence: [
+    { book: "1timothy", ref: "2:13", quote: "Adam was first formed" },
+    { book: "genesis", ref: "2:7", quote: "the LORD God formed man of the dust of the ground" } ] },
+  { ids: { "1timothy": "pilate", "matthew": "pilate" }, evidence: [
+    { book: "1timothy", ref: "6:13", quote: "Pontius Pilate" },
+    { book: "matthew", ref: "27:2", quote: "Pontius Pilate the governor" } ] },
+  { ids: { "1timothy": "pilate", "luke": "pilate" }, evidence: [
+    { book: "1timothy", ref: "6:13", quote: "Pontius Pilate" },
+    { book: "luke", ref: "3:1", quote: "Pontius Pilate being governor of Judaea" } ] },
+  { ids: { "2timothy": "demas", "colossians": "demas" }, evidence: [
+    { book: "2timothy", ref: "4:10", quote: "Demas hath forsaken me" },
+    { book: "2timothy", ref: "4:11", quote: "Only Luke is with me" },
+    { book: "colossians", ref: "4:14", quote: "Luke, the beloved physician, and Demas" } ] },
+  { ids: { "2timothy": "luke", "colossians": "luke" }, evidence: [
+    { book: "2timothy", ref: "4:10", quote: "Demas hath forsaken me" },
+    { book: "2timothy", ref: "4:11", quote: "Only Luke is with me" },
+    { book: "colossians", ref: "4:14", quote: "Luke, the beloved physician, and Demas" } ] },
+  { ids: { "2timothy": "tychicus", "ephesians": "tychicus" }, evidence: [
+    { book: "2timothy", ref: "4:12", quote: "Tychicus have I sent to Ephesus" },
+    { book: "ephesians", ref: "1:1", quote: "the saints which are at Ephesus" },
+    { book: "ephesians", ref: "6:22", quote: "Whom I have sent unto you" } ] },
+  { ids: { "titus": "tychicus", "colossians": "tychicus" }, evidence: [
+    { book: "titus", ref: "3:12", quote: "When I shall send Artemas unto thee, or Tychicus" },
+    { book: "colossians", ref: "4:8", quote: "Whom I have sent unto you" } ] },
+  { ids: { "philemon": "onesimus", "colossians": "onesimus" }, evidence: [
+    { book: "philemon", ref: "1:16", quote: "a brother beloved" },
+    { book: "colossians", ref: "4:9", quote: "Onesimus, a faithful and beloved brother" } ] }
 ];
