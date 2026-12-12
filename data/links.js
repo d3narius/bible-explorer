@@ -856,5 +856,38 @@ window.LINKS = [
     { book: "numbers", ref: "31:16", quote: "the children of Israel, through the counsel of Balaam" } ] },
   { ids: { "revelation": "moses", "exodus": "moses" }, evidence: [
     { book: "revelation", ref: "15:3", quote: "the song of Moses the servant of God" },
-    { book: "exodus", ref: "15:1", quote: "Then sang Moses and the children of Israel this song" } ] }
+    { book: "exodus", ref: "15:1", quote: "Then sang Moses and the children of Israel this song" } ] },
+  { ids: { "ruth": "david", "1samuel": "david" }, evidence: [
+    { book: "ruth", ref: "4:22", quote: "Jesse begat David" },
+    { book: "1samuel", ref: "17:12", quote: "David was the son of that Ephrathite of Bethlehemjudah, whose name was Jesse" } ] },
+  { ids: { "ruth": "jesse", "1samuel": "jesse" }, evidence: [
+    { book: "ruth", ref: "4:17", quote: "Jesse, the father of David" },
+    { book: "1samuel", ref: "17:12", quote: "David was the son of that Ephrathite of Bethlehemjudah, whose name was Jesse" } ] },
+  { ids: { "ruth": "david", "matthew": "david" }, evidence: [
+    { book: "ruth", ref: "4:22", quote: "Jesse begat David" },
+    { book: "matthew", ref: "1:6", quote: "Jesse begat David the king" } ] },
+  { ids: { "1samuel": "david", "2samuel": "david" }, evidence: [
+    { book: "1samuel", ref: "18:27", quote: "David brought their foreskins" },
+    { book: "2samuel", ref: "3:14", quote: "my wife Michal, which I espoused to me for an hundred foreskins of the Philistines" } ] },
+  { ids: { "1samuel": "michal", "2samuel": "michal" }, evidence: [
+    { book: "1samuel", ref: "18:27", quote: "Saul gave him Michal his daughter to wife" },
+    { book: "2samuel", ref: "3:14", quote: "my wife Michal, which I espoused to me for an hundred foreskins of the Philistines" } ] },
+  { ids: { "1samuel": "saul", "2samuel": "saul" }, evidence: [
+    { book: "1samuel", ref: "31:8", quote: "they found Saul and his three sons fallen in mount Gilboa" },
+    { book: "2samuel", ref: "21:12", quote: "when the Philistines had slain Saul in Gilboa" } ] },
+  { ids: { "1samuel": "jonathan", "2samuel": "jonathan" }, evidence: [
+    { book: "1samuel", ref: "14:1", quote: "Jonathan the son of Saul" },
+    { book: "2samuel", ref: "21:7", quote: "Jonathan the son of Saul" } ] },
+  { ids: { "1samuel": "abner", "2samuel": "abner" }, evidence: [
+    { book: "1samuel", ref: "14:50", quote: "the captain of his host was Abner, the son of Ner" },
+    { book: "2samuel", ref: "2:8", quote: "Abner the son of Ner, captain of Saul's host" } ] },
+  { ids: { "1samuel": "abishai", "2samuel": "abishai" }, evidence: [
+    { book: "1samuel", ref: "26:6", quote: "Abishai the son of Zeruiah, brother to Joab" },
+    { book: "2samuel", ref: "23:18", quote: "Abishai, the brother of Joab, the son of Zeruiah" } ] },
+  { ids: { "1samuel": "gad", "2samuel": "gad" }, evidence: [
+    { book: "1samuel", ref: "22:5", quote: "the prophet Gad" },
+    { book: "2samuel", ref: "24:11", quote: "the prophet Gad" } ] },
+  { ids: { "1samuel": "david", "mark": "david" }, evidence: [
+    { book: "1samuel", ref: "21:6", quote: "there was no bread there but the shewbread" },
+    { book: "mark", ref: "2:26", quote: "did eat the shewbread" } ] }
 ];

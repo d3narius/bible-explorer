@@ -1,6 +1,6 @@
 # Bible explorer
 
-An interactive study site for books of the Bible, using the King James Version text. It covers Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, and Judges from the Old Testament, and all 27 books of the New Testament. The home page lists all 66 books by testament, with a filter; pick a book there, or from the book button at the top of any page.
+An interactive study site for books of the Bible, using the King James Version text. It covers Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, and 2 Samuel from the Old Testament, and all 27 books of the New Testament. The home page lists all 66 books by testament, with a filter; pick a book there, or from the book button at the top of any page.
 
 **Live site:** https://d3narius.github.io/bible-explorer/
 
@@ -53,10 +53,11 @@ Then open http://localhost:8000.
 
 A character is linked across two books only when both books describe them in the same or matching words. The wording from each book is shown on the character page with its verse, and every quoted phrase is checked against the KJV verse. Links are made between pairs of books:
 
-There are 275 links. Most join the same person across the gospels, Acts, and the letters, or join an Old Testament person to a New Testament book that quotes or describes them (for example Abraham, Genesis 15:6 and Romans 4:3; Rahab, Joshua 6:25, Hebrews 11:31, and James 2:25; Balaam, Numbers 22:28 and 2 Peter 2:16). The full list, with the quoted words, is in `data/links.js`.
+There are 286 links. Most join the same person across the gospels, Acts, and the letters, or join an Old Testament person to a New Testament book that quotes or describes them (for example Abraham, Genesis 15:6 and Romans 4:3; Rahab, Joshua 6:25, Hebrews 11:31, and James 2:25; Balaam, Numbers 22:28 and 2 Peter 2:16). The full list, with the quoted words, is in `data/links.js`.
 
 A shared name alone is not enough:
 
+- In 1 and 2 Samuel, people who share a name are kept apart unless the text joins them: Abinadab whose house held the ark (1 Samuel 7:1) and Jesse's son Abinadab (16:8); Ahiah (14:3) and Ahimelech (21:1), both called sons of Ahitub; Ahimelech the priest and Ahimelech the Hittite (26:6); Saul's wife Ahinoam (14:50) and David's wife Ahinoam of Jezreel (25:43); Jonathan the son of Saul and Jonathan the son of Abiathar (2 Samuel 15:27); Absalom's sister Tamar (13:1) and his daughter Tamar (14:27); and Jonathan's son Mephibosheth and Rizpah's son Mephibosheth (21:8). Ishui (1 Samuel 14:49) is not joined to Ishbosheth, and Abiathar is not linked between the two books, because 2 Samuel 8:17 names "Ahimelech the son of Abiathar" while 1 Samuel 22:20 names Abiathar a son of Ahimelech.
 - Jabin stays unlinked: Joshua 11:1 has "Jabin king of Hazor" and Judges 4:2 has "Jabin king of Canaan, that reigned in Hazor", but neither book says they are the same man.
 - Within Genesis and Exodus, people who share a name or title are kept apart unless the text joins them: the two men called Enoch and the two called Lamech, Abimelech of Gerar in Abraham's day and in Isaac's, the Pharaoh of Abram's day and of Joseph's, and the king of Egypt of Exodus 1–2 (who dies in 2:23) and the Pharaoh of the plagues. Moses' sister in Exodus 2:4 is not named, so she is not joined to Miriam, and Reuel (Exodus 2:18) is not joined to Jethro (Exodus 3:1).
 - In Acts, people who share a name are kept apart unless the text joins them: the three men called Ananias (5:1, 9:10, 23:2), Philip one of the seven (6:5, 21:8) and Philip who preached in Samaria (8:5), James the brother of John (12:2) and the James of 15:13 and 21:18, the Agabus of 11:28 and of 21:10, Herod the king (12:1), and Gamaliel (5:34 and 22:3). Saul and Paul are one person, as 13:9 states ("Saul, (who also is called Paul,)").
