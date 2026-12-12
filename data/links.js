@@ -670,5 +670,41 @@ window.LINKS = [
     { book: "genesis", ref: "3:13", quote: "The serpent beguiled me" } ] },
   { ids: { "2corinthians": "abraham", "romans": "abraham" }, evidence: [
     { book: "2corinthians", ref: "11:22", quote: "the seed of Abraham" },
-    { book: "romans", ref: "11:1", quote: "of the seed of Abraham" } ] }
+    { book: "romans", ref: "11:1", quote: "of the seed of Abraham" } ] },
+  { ids: { "galatians": "abraham", "genesis": "abraham" }, evidence: [
+    { book: "galatians", ref: "3:6", quote: "Abraham believed God, and it was accounted to him for righteousness" },
+    { book: "genesis", ref: "15:6", quote: "he believed in the LORD; and he counted it to him for righteousness" } ] },
+  { ids: { "galatians": "abraham", "romans": "abraham" }, evidence: [
+    { book: "galatians", ref: "3:6", quote: "Abraham believed God, and it was accounted to him for righteousness" },
+    { book: "romans", ref: "4:3", quote: "Abraham believed God, and it was counted unto him for righteousness" } ] },
+  { ids: { "galatians": "agar", "genesis": "hagar" }, evidence: [
+    { book: "galatians", ref: "4:30", quote: "Cast out the bondwoman and her son" },
+    { book: "genesis", ref: "21:10", quote: "Cast out this bondwoman and her son" } ] },
+  { ids: { "galatians": "isaac", "romans": "isaac" }, evidence: [
+    { book: "galatians", ref: "4:28", quote: "as Isaac was, are the children of promise" },
+    { book: "romans", ref: "9:8", quote: "the children of the promise" } ] },
+  { ids: { "galatians": "paul", "acts": "paul" }, evidence: [
+    { book: "galatians", ref: "2:1", quote: "I went up again to Jerusalem with Barnabas" },
+    { book: "acts", ref: "15:2", quote: "Paul and Barnabas" } ] },
+  { ids: { "galatians": "barnabas", "acts": "barnabas" }, evidence: [
+    { book: "galatians", ref: "2:1", quote: "I went up again to Jerusalem with Barnabas" },
+    { book: "acts", ref: "15:2", quote: "Paul and Barnabas" } ] },
+  { ids: { "philippians": "paul", "romans": "paul" }, evidence: [
+    { book: "philippians", ref: "3:5", quote: "of the tribe of Benjamin" },
+    { book: "romans", ref: "11:1", quote: "of the tribe of Benjamin" } ] },
+  { ids: { "ephesians": "paul", "colossians": "paul" }, evidence: [
+    { book: "ephesians", ref: "1:1", quote: "Paul, an apostle of Jesus Christ by the will of God" },
+    { book: "colossians", ref: "1:1", quote: "Paul, an apostle of Jesus Christ by the will of God" } ] },
+  { ids: { "colossians": "paul", "2corinthians": "paul" }, evidence: [
+    { book: "colossians", ref: "1:1", quote: "Paul, an apostle of Jesus Christ by the will of God" },
+    { book: "2corinthians", ref: "1:1", quote: "Paul, an apostle of Jesus Christ by the will of God" } ] },
+  { ids: { "ephesians": "tychicus", "colossians": "tychicus" }, evidence: [
+    { book: "ephesians", ref: "6:21", quote: "Tychicus, a beloved brother and faithful minister in the Lord" },
+    { book: "colossians", ref: "4:7", quote: "Tychicus declare unto you, who is a beloved brother, and a faithful minister" } ] },
+  { ids: { "philippians": "timotheus", "1corinthians": "timotheus" }, evidence: [
+    { book: "philippians", ref: "2:22", quote: "as a son with the father, he hath served with me" },
+    { book: "1corinthians", ref: "4:17", quote: "Timotheus, who is my beloved son" } ] },
+  { ids: { "philippians": "timotheus", "colossians": "timotheus" }, evidence: [
+    { book: "philippians", ref: "1:1", quote: "Paul and Timotheus" },
+    { book: "colossians", ref: "1:1", quote: "Paul, an apostle of Jesus Christ by the will of God, and Timotheus our brother" } ] }
 ];
