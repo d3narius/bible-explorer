@@ -208,5 +208,80 @@ window.LINKS = [
     { book: "genesis", ref: "7:7", quote: "into the ark" } ] },
   { ids: { matthew: "abel", hebrews: "abel" }, evidence: [
     { book: "matthew", ref: "23:35", quote: "the blood of righteous Abel" },
-    { book: "hebrews", ref: "11:4", quote: "he obtained witness that he was righteous" } ] }
+    { book: "hebrews", ref: "11:4", quote: "he obtained witness that he was righteous" } ] },
+  { ids: { mark: "jesus", matthew: "jesus" }, evidence: [
+    { book: "mark", ref: "15:26", quote: "THE KING OF THE JEWS" },
+    { book: "matthew", ref: "27:37", quote: "THE KING OF THE JEWS" } ] },
+  { ids: { mark: "peter", matthew: "peter" }, evidence: [
+    { book: "mark", ref: "8:29", quote: "Thou art the Christ" },
+    { book: "matthew", ref: "16:16", quote: "Thou art the Christ" } ] },
+  { ids: { mark: "andrew", matthew: "andrew" }, evidence: [
+    { book: "mark", ref: "1:16", quote: "Andrew his brother casting a net into the sea" },
+    { book: "matthew", ref: "4:18", quote: "Andrew his brother, casting a net into the sea" } ] },
+  { ids: { mark: "james-zebedee", matthew: "james-zebedee" }, evidence: [
+    { book: "mark", ref: "1:19", quote: "James the son of Zebedee, and John his brother" },
+    { book: "matthew", ref: "4:21", quote: "James the son of Zebedee, and John his brother" } ] },
+  { ids: { mark: "john-zebedee", matthew: "john-zebedee" }, evidence: [
+    { book: "mark", ref: "1:19", quote: "James the son of Zebedee, and John his brother" },
+    { book: "matthew", ref: "4:21", quote: "James the son of Zebedee, and John his brother" } ] },
+  { ids: { mark: "zebedee", matthew: "zebedee" }, evidence: [
+    { book: "mark", ref: "1:20", quote: "their father Zebedee" },
+    { book: "matthew", ref: "4:21", quote: "Zebedee their father" } ] },
+  { ids: { mark: "john-baptist", matthew: "john-baptist" }, evidence: [
+    { book: "mark", ref: "1:6", quote: "John was clothed with camel's hair" },
+    { book: "matthew", ref: "3:4", quote: "John had his raiment of camel's hair" } ] },
+  { ids: { mark: "judas", matthew: "judas" }, evidence: [
+    { book: "mark", ref: "3:19", quote: "Judas Iscariot, which also betrayed him" },
+    { book: "matthew", ref: "10:4", quote: "Judas Iscariot, who also betrayed him" } ] },
+  { ids: { mark: "herod", matthew: "herod-tetrarch" }, evidence: [
+    { book: "mark", ref: "6:17", quote: "Herodias' sake, his brother Philip's wife" },
+    { book: "matthew", ref: "14:3", quote: "Herodias' sake, his brother Philip's wife" } ] },
+  { ids: { mark: "herodias", matthew: "herodias" }, evidence: [
+    { book: "mark", ref: "6:17", quote: "Herodias' sake, his brother Philip's wife" },
+    { book: "matthew", ref: "14:3", quote: "Herodias' sake, his brother Philip's wife" } ] },
+  { ids: { mark: "satan", matthew: "devil" }, evidence: [
+    { book: "mark", ref: "1:13", quote: "tempted of Satan" },
+    { book: "matthew", ref: "4:10", quote: "Get thee hence, Satan" } ] },
+  { ids: { mark: "elias", matthew: "elias" }, evidence: [
+    { book: "mark", ref: "9:4", quote: "Elias with Moses" },
+    { book: "matthew", ref: "17:3", quote: "Moses and Elias" } ] },
+  { ids: { mark: "moses", matthew: "moses" }, evidence: [
+    { book: "mark", ref: "9:4", quote: "Elias with Moses" },
+    { book: "matthew", ref: "17:3", quote: "Moses and Elias" } ] },
+  { ids: { mark: "david", matthew: "david" }, evidence: [
+    { book: "mark", ref: "12:36", quote: "The LORD said to my Lord" },
+    { book: "matthew", ref: "22:44", quote: "The LORD said unto my Lord" } ] },
+  { ids: { mark: "abraham", matthew: "abraham" }, evidence: [
+    { book: "mark", ref: "12:26", quote: "I am the God of Abraham" },
+    { book: "matthew", ref: "22:32", quote: "I am the God of Abraham" } ] },
+  { ids: { mark: "jesus-family", matthew: "jesus-brethren" }, evidence: [
+    { book: "mark", ref: "6:3", quote: "the brother of James, and Joses" },
+    { book: "matthew", ref: "13:55", quote: "his brethren, James, and Joses" } ] },
+  { ids: { mark: "anointing-woman", matthew: "anointing-woman" }, evidence: [
+    { book: "mark", ref: "14:3", quote: "in the house of Simon the leper" },
+    { book: "matthew", ref: "26:6", quote: "in the house of Simon the leper" } ] },
+  { ids: { mark: "pilate", matthew: "pilate" }, evidence: [
+    { book: "mark", ref: "15:2", quote: "Art thou the King of the Jews" },
+    { book: "matthew", ref: "27:11", quote: "Art thou the King of the Jews" } ] },
+  { ids: { mark: "barabbas", matthew: "barabbas" }, evidence: [
+    { book: "mark", ref: "15:15", quote: "released Barabbas unto them" },
+    { book: "matthew", ref: "27:26", quote: "released he Barabbas unto them" } ] },
+  { ids: { mark: "simon-cyrene", matthew: "simon-cyrene" }, evidence: [
+    { book: "mark", ref: "15:21", quote: "Simon a Cyrenian" },
+    { book: "matthew", ref: "27:32", quote: "a man of Cyrene, Simon by name" } ] },
+  { ids: { mark: "joseph-arimathaea", matthew: "joseph-arimathaea" }, evidence: [
+    { book: "mark", ref: "15:43", quote: "Joseph of Arimathaea" },
+    { book: "matthew", ref: "27:57", quote: "of Arimathaea, named Joseph" } ] },
+  { ids: { mark: "mary-magdalene", matthew: "mary-magdalene" }, evidence: [
+    { book: "mark", ref: "15:40", quote: "Mary Magdalene" },
+    { book: "matthew", ref: "27:56", quote: "Mary Magdalene" } ] },
+  { ids: { mark: "mary-james", matthew: "mary-james" }, evidence: [
+    { book: "mark", ref: "15:40", quote: "Mary the mother of James the less and of Joses" },
+    { book: "matthew", ref: "27:56", quote: "Mary the mother of James and Joses" } ] },
+  { ids: { mark: "peter", acts: "peter" }, evidence: [
+    { book: "mark", ref: "3:16", quote: "Simon he surnamed Peter" },
+    { book: "acts", ref: "10:5", quote: "Simon, whose surname is Peter" } ] },
+  { ids: { mark: "jesus", acts: "jesus" }, evidence: [
+    { book: "mark", ref: "16:6", quote: "Ye seek Jesus of Nazareth, which was crucified" },
+    { book: "acts", ref: "2:22", quote: "Jesus of Nazareth" } ] }
 ];
