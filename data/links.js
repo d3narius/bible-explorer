@@ -889,5 +889,77 @@ window.LINKS = [
     { book: "2samuel", ref: "24:11", quote: "the prophet Gad" } ] },
   { ids: { "1samuel": "david", "mark": "david" }, evidence: [
     { book: "1samuel", ref: "21:6", quote: "there was no bread there but the shewbread" },
-    { book: "mark", ref: "2:26", quote: "did eat the shewbread" } ] }
+    { book: "mark", ref: "2:26", quote: "did eat the shewbread" } ] },
+  { ids: { "2samuel": "david", "1kings": "david" }, evidence: [
+    { book: "2samuel", ref: "5:5", quote: "in Jerusalem he reigned thirty and three years over all Israel and Judah" },
+    { book: "1kings", ref: "2:11", quote: "thirty and three years reigned he in Jerusalem" } ] },
+  { ids: { "2samuel": "solomon", "1kings": "solomon" }, evidence: [
+    { book: "2samuel", ref: "12:24", quote: "David comforted Bathsheba his wife, and went in unto her, and lay with her: and she bare a son, and he called his name Solomon" },
+    { book: "1kings", ref: "1:11", quote: "Bathsheba the mother of Solomon" } ] },
+  { ids: { "2samuel": "bathsheba", "1kings": "bathsheba" }, evidence: [
+    { book: "2samuel", ref: "12:24", quote: "she bare a son, and he called his name Solomon" },
+    { book: "1kings", ref: "1:11", quote: "Bathsheba the mother of Solomon" } ] },
+  { ids: { "2samuel": "joab", "1kings": "joab" }, evidence: [
+    { book: "2samuel", ref: "3:30", quote: "Joab and Abishai his brother slew Abner" },
+    { book: "1kings", ref: "2:5", quote: "what Joab the son of Zeruiah did to me, and what he did to the two captains of the hosts of Israel, unto Abner the son of Ner, and unto Amasa the son of Jether, whom he slew" } ] },
+  { ids: { "2samuel": "nathan", "1kings": "nathan" }, evidence: [
+    { book: "2samuel", ref: "12:25", quote: "Nathan the prophet" },
+    { book: "1kings", ref: "1:8", quote: "Nathan the prophet" } ] },
+  { ids: { "2samuel": "zadok", "1kings": "zadok" }, evidence: [
+    { book: "2samuel", ref: "15:27", quote: "Zadok the priest" },
+    { book: "1kings", ref: "1:8", quote: "Zadok the priest" } ] },
+  { ids: { "2samuel": "benaiah", "1kings": "benaiah" }, evidence: [
+    { book: "2samuel", ref: "8:18", quote: "Benaiah the son of Jehoiada" },
+    { book: "1kings", ref: "1:8", quote: "Benaiah the son of Jehoiada" } ] },
+  { ids: { "2samuel": "abiathar", "1kings": "abiathar" }, evidence: [
+    { book: "2samuel", ref: "15:29", quote: "Zadok therefore and Abiathar carried the ark of God again to Jerusalem" },
+    { book: "1kings", ref: "2:26", quote: "thou barest the ark of the Lord GOD before David my father" } ] },
+  { ids: { "2samuel": "jonathan-abiathar", "1kings": "jonathan-abiathar" }, evidence: [
+    { book: "2samuel", ref: "15:27", quote: "Jonathan the son of Abiathar" },
+    { book: "1kings", ref: "1:42", quote: "Jonathan the son of Abiathar the priest" } ] },
+  { ids: { "2samuel": "shimei", "1kings": "shimei" }, evidence: [
+    { book: "2samuel", ref: "16:5", quote: "Shimei, the son of Gera" },
+    { book: "1kings", ref: "2:8", quote: "Shimei the son of Gera, a Benjamite of Bahurim, which cursed me with a grievous curse" } ] },
+  { ids: { "2samuel": "hiram", "1kings": "hiram" }, evidence: [
+    { book: "2samuel", ref: "5:11", quote: "Hiram king of Tyre" },
+    { book: "1kings", ref: "5:1", quote: "Hiram king of Tyre" } ] },
+  { ids: { "1kings": "elijah", "romans": "elias" }, evidence: [
+    { book: "1kings", ref: "19:18", quote: "I have left me seven thousand in Israel, all the knees which have not bowed unto Baal" },
+    { book: "romans", ref: "11:4", quote: "I have reserved to myself seven thousand men, who have not bowed the knee to the image of Baal" } ] },
+  { ids: { "1kings": "elijah", "2kings": "elijah" }, evidence: [
+    { book: "1kings", ref: "17:1", quote: "Elijah the Tishbite" },
+    { book: "2kings", ref: "1:8", quote: "It is Elijah the Tishbite" } ] },
+  { ids: { "1kings": "elisha", "2kings": "elisha" }, evidence: [
+    { book: "1kings", ref: "19:19", quote: "Elisha the son of Shaphat" },
+    { book: "2kings", ref: "3:11", quote: "Elisha the son of Shaphat" } ] },
+  { ids: { "1kings": "jehoshaphat", "2kings": "jehoshaphat" }, evidence: [
+    { book: "1kings", ref: "22:10", quote: "Jehoshaphat the king of Judah" },
+    { book: "2kings", ref: "3:7", quote: "Jehoshaphat the king of Judah" } ] },
+  { ids: { "1kings": "jezebel", "2kings": "jezebel" }, evidence: [
+    { book: "1kings", ref: "21:23", quote: "The dogs shall eat Jezebel by the wall of Jezreel" },
+    { book: "2kings", ref: "9:10", quote: "the dogs shall eat Jezebel in the portion of Jezreel" } ] },
+  { ids: { "1kings": "ahaziah", "2kings": "ahaziah-israel" }, evidence: [
+    { book: "1kings", ref: "22:51", quote: "Ahaziah the son of Ahab began to reign over Israel in Samaria" },
+    { book: "2kings", ref: "1:2", quote: "Ahaziah fell down through a lattice in his upper chamber that was in Samaria" } ] },
+  { ids: { "1kings": "naboth", "2kings": "naboth" }, evidence: [
+    { book: "1kings", ref: "21:1", quote: "Naboth the Jezreelite" },
+    { book: "2kings", ref: "9:21", quote: "Naboth the Jezreelite" } ] },
+  { ids: { "1kings": "benhadad", "2kings": "benhadad" }, evidence: [
+    { book: "1kings", ref: "20:1", quote: "Benhadad the king of Syria" },
+    { book: "2kings", ref: "8:7", quote: "Benhadad the king of Syria" } ] },
+  { ids: { "1kings": "jeroboam", "2kings": "jeroboam-nebat" }, evidence: [
+    { book: "1kings", ref: "11:26", quote: "Jeroboam the son of Nebat" },
+    { book: "2kings", ref: "17:21", quote: "Jeroboam the son of Nebat" } ] },
+  { ids: { "1kings": "man-of-god-judah", "2kings": "man-of-god-judah" }, evidence: [
+    { book: "1kings", ref: "13:14", quote: "the man of God that camest from Judah" },
+    { book: "2kings", ref: "23:17", quote: "the man of God, which came from Judah" } ] },
+  { ids: { "1kings": "solomon", "2kings": "solomon" }, evidence: [
+    { book: "1kings", ref: "11:5", quote: "Solomon went after Ashtoreth the goddess of the Zidonians" },
+    { book: "2kings", ref: "23:13", quote: "Solomon the king of Israel had builded for Ashtoreth the abomination of the Zidonians" } ] },
+  { ids: { "1kings": "david", "2kings": "david" }, evidence: [
+    { book: "1kings", ref: "11:13", quote: "for David my servant's sake" },
+    { book: "2kings", ref: "8:19", quote: "for David his servant's sake" } ] },
+  { ids: { "2kings": "elijah", "luke": "elias" }, evidence: [
+    { book: "2kings", ref: "1:10", quote: "let fire come down from heaven, and consume thee and thy fifty" },
+    { book: "luke", ref: "9:54", quote: "fire to come down from heaven, and consume them, even as Elias did" } ] }
 ];
