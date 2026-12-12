@@ -1153,5 +1153,8 @@ window.LINKS = [
     { book: "nehemiah", ref: "12:26", quote: "Ezra the priest, the scribe" } ] },
   { ids: { "ezra": "artaxerxes", "nehemiah": "artaxerxes" }, evidence: [
     { book: "ezra", ref: "7:7", quote: "Artaxerxes the king" },
-    { book: "nehemiah", ref: "2:1", quote: "Artaxerxes the king" } ] }
+    { book: "nehemiah", ref: "2:1", quote: "Artaxerxes the king" } ] },
+  { ids: { "job": "job", "james": "job" }, evidence: [
+    { book: "job", ref: "42:12", quote: "the LORD blessed the latter end of Job" },
+    { book: "james", ref: "5:11", quote: "Ye have heard of the patience of Job, and have seen the end of the Lord" } ] }
 ];
