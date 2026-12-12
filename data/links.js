@@ -1288,5 +1288,23 @@ window.LINKS = [
     { book: "ezekiel", ref: "1:2", quote: "king Jehoiachin's captivity" } ] },
   { ids: { "jeremiah": "nebuchadrezzar", "ezekiel": "nebuchadrezzar" }, evidence: [
     { book: "jeremiah", ref: "46:13", quote: "Nebuchadrezzar king of Babylon should come and smite the land of Egypt" },
-    { book: "ezekiel", ref: "29:19", quote: "I will give the land of Egypt unto Nebuchadrezzar king of Babylon" } ] }
+    { book: "ezekiel", ref: "29:19", quote: "I will give the land of Egypt unto Nebuchadrezzar king of Babylon" } ] },
+  { ids: { "2kings": "nebuchadnezzar", "daniel": "nebuchadnezzar" }, evidence: [
+    { book: "2kings", ref: "24:11", quote: "Nebuchadnezzar king of Babylon came against the city" },
+    { book: "daniel", ref: "1:1", quote: "came Nebuchadnezzar king of Babylon unto Jerusalem, and besieged it" } ] },
+  { ids: { "jeremiah": "nebuchadnezzar", "daniel": "nebuchadnezzar" }, evidence: [
+    { book: "jeremiah", ref: "34:1", quote: "Nebuchadnezzar king of Babylon, and all his army" },
+    { book: "daniel", ref: "1:1", quote: "Nebuchadnezzar king of Babylon unto Jerusalem" } ] },
+  { ids: { "2chronicles": "nebuchadnezzar", "daniel": "nebuchadnezzar" }, evidence: [
+    { book: "2chronicles", ref: "36:6", quote: "Against him came up Nebuchadnezzar king of Babylon" },
+    { book: "daniel", ref: "1:1", quote: "came Nebuchadnezzar king of Babylon unto Jerusalem" } ] },
+  { ids: { "2kings": "jehoiakim", "daniel": "jehoiakim" }, evidence: [
+    { book: "2kings", ref: "24:1", quote: "Nebuchadnezzar king of Babylon came up, and Jehoiakim became his servant" },
+    { book: "daniel", ref: "1:1", quote: "In the third year of the reign of Jehoiakim king of Judah came Nebuchadnezzar" } ] },
+  { ids: { "jeremiah": "jeremiah", "daniel": "jeremiah" }, evidence: [
+    { book: "jeremiah", ref: "25:11", quote: "these nations shall serve the king of Babylon seventy years" },
+    { book: "daniel", ref: "9:2", quote: "the word of the LORD came to Jeremiah the prophet, that he would accomplish seventy years" } ] },
+  { ids: { "ezra": "cyrus", "daniel": "cyrus" }, evidence: [
+    { book: "ezra", ref: "1:1", quote: "Cyrus king of Persia" },
+    { book: "daniel", ref: "10:1", quote: "Cyrus king of Persia" } ] }
 ];
