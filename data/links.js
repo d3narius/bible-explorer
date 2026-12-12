@@ -1180,5 +1180,14 @@ window.LINKS = [
     { book: "psalms", ref: "105:17", quote: "He sent a man before them, even Joseph, who was sold for a servant" } ] },
   { ids: { "1chronicles": "abraham", "psalms": "abraham" }, evidence: [
     { book: "1chronicles", ref: "16:16", quote: "Even of the covenant which he made with Abraham, and of his oath unto Isaac" },
-    { book: "psalms", ref: "105:9", quote: "Which covenant he made with Abraham, and his oath unto Isaac" } ] }
+    { book: "psalms", ref: "105:9", quote: "Which covenant he made with Abraham, and his oath unto Isaac" } ] },
+  { ids: { "1kings": "solomon", "proverbs": "solomon" }, evidence: [
+    { book: "1kings", ref: "4:32", quote: "he spake three thousand proverbs" },
+    { book: "proverbs", ref: "1:1", quote: "The proverbs of Solomon the son of David, king of Israel" } ] },
+  { ids: { "2kings": "hezekiah", "proverbs": "hezekiah" }, evidence: [
+    { book: "2kings", ref: "18:14", quote: "Hezekiah king of Judah" },
+    { book: "proverbs", ref: "25:1", quote: "Hezekiah king of Judah" } ] },
+  { ids: { "1kings": "solomon", "songofsolomon": "solomon" }, evidence: [
+    { book: "1kings", ref: "4:32", quote: "his songs were a thousand and five" },
+    { book: "songofsolomon", ref: "1:1", quote: "The song of songs, which is Solomon's" } ] }
 ];
