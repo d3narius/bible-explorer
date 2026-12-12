@@ -1,6 +1,6 @@
 # Bible explorer
 
-An interactive study site for books of the Bible, using the King James Version text. It covers Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 and 2 Samuel, 1 and 2 Kings, 1 and 2 Chronicles, Ezra, Nehemiah, Esther, and Job from the Old Testament, and all 27 books of the New Testament. The home page lists all 66 books by testament, with a filter; pick a book there, or from the book button at the top of any page.
+An interactive study site for books of the Bible, using the King James Version text. It covers Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 and 2 Samuel, 1 and 2 Kings, 1 and 2 Chronicles, Ezra, Nehemiah, Esther, Job, and Psalms from the Old Testament, and all 27 books of the New Testament. The home page lists all 66 books by testament, with a filter; pick a book there, or from the book button at the top of any page.
 
 **Live site:** https://d3narius.github.io/bible-explorer/
 
@@ -53,7 +53,7 @@ Then open http://localhost:8000.
 
 A character is linked across two books only when both books describe them in the same or matching words. The wording from each book is shown on the character page with its verse, and every quoted phrase is checked against the KJV verse. Links are made between pairs of books:
 
-There are 375 links. Most join the same person across the gospels, Acts, and the letters, or join an Old Testament person to a New Testament book that quotes or describes them (for example Abraham, Genesis 15:6 and Romans 4:3; Rahab, Joshua 6:25, Hebrews 11:31, and James 2:25; Balaam, Numbers 22:28 and 2 Peter 2:16). The full list, with the quoted words, is in `data/links.js`.
+There are 383 links. Most join the same person across the gospels, Acts, and the letters, or join an Old Testament person to a New Testament book that quotes or describes them (for example Abraham, Genesis 15:6 and Romans 4:3; Rahab, Joshua 6:25, Hebrews 11:31, and James 2:25; Balaam, Numbers 22:28 and 2 Peter 2:16). The full list, with the quoted words, is in `data/links.js`.
 
 A shared name alone is not enough:
 
@@ -71,5 +71,5 @@ A shared name alone is not enough:
 
 ## Sources and notes
 
-- Scripture text: King James Version (Authorized Version), public domain outside the United Kingdom. Text taken from [gratis.bible](https://gratis.bible/en/kjv/), which has no section headings or footnotes. gratis.bible has no text for the one-chapter books Philemon, 2 John, 3 John, and Jude; their KJV text comes from [christianity.com](https://www.christianity.com/bible/kjv/), with its section headings and footnote markers removed. The New Testament has 7,957 verses, matching the standard KJV count. A sample of Joshua and Judges was compared with the earlier christianity.com text: the words matched in every verse, and the only differences were LORD printed in capitals.
+- Scripture text: King James Version (Authorized Version), public domain outside the United Kingdom. Text taken from [gratis.bible](https://gratis.bible/en/kjv/), which has no section headings or footnotes. gratis.bible has no text for the one-chapter books Philemon, 2 John, 3 John, and Jude; their KJV text comes from [christianity.com](https://www.christianity.com/bible/kjv/), with its section headings and footnote markers removed. The KJV text from gratis.bible does not include the psalm titles (such as "A Psalm of David"), so the site says nothing about who wrote a psalm; Psalms lists only the people the psalms themselves name. The New Testament has 7,957 verses, matching the standard KJV count. A sample of Joshua and Judges was compared with the earlier christianity.com text: the words matched in every verse, and the only differences were LORD printed in capitals.
 - Character profiles, incident summaries, chapter summaries, and timeline entries are paraphrases of the KJV text written for this site. Each statement cites the verse it comes from, and nothing is included that the text does not state. Every timeline entry and every step in a scaled chart quotes the words of its verse, and the stated number is checked against those words.

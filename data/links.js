@@ -1156,5 +1156,29 @@ window.LINKS = [
     { book: "nehemiah", ref: "2:1", quote: "Artaxerxes the king" } ] },
   { ids: { "job": "job", "james": "job" }, evidence: [
     { book: "job", ref: "42:12", quote: "the LORD blessed the latter end of Job" },
-    { book: "james", ref: "5:11", quote: "Ye have heard of the patience of Job, and have seen the end of the Lord" } ] }
+    { book: "james", ref: "5:11", quote: "Ye have heard of the patience of Job, and have seen the end of the Lord" } ] },
+  { ids: { "psalms": "melchizedek", "hebrews": "melchisedec" }, evidence: [
+    { book: "psalms", ref: "110:4", quote: "Thou art a priest for ever after the order of Melchizedek" },
+    { book: "hebrews", ref: "5:6", quote: "Thou art a priest for ever after the order of Melchisedec" } ] },
+  { ids: { "2samuel": "david", "psalms": "david" }, evidence: [
+    { book: "2samuel", ref: "22:51", quote: "sheweth mercy to his anointed, unto David, and to his seed for evermore" },
+    { book: "psalms", ref: "18:50", quote: "sheweth mercy to his anointed, to David, and to his seed for evermore" } ] },
+  { ids: { "numbers": "moses", "psalms": "moses" }, evidence: [
+    { book: "numbers", ref: "33:1", quote: "under the hand of Moses and Aaron" },
+    { book: "psalms", ref: "77:20", quote: "by the hand of Moses and Aaron" } ] },
+  { ids: { "numbers": "aaron", "psalms": "aaron" }, evidence: [
+    { book: "numbers", ref: "33:1", quote: "under the hand of Moses and Aaron" },
+    { book: "psalms", ref: "77:20", quote: "by the hand of Moses and Aaron" } ] },
+  { ids: { "numbers": "phinehas", "psalms": "phinehas" }, evidence: [
+    { book: "numbers", ref: "25:8", quote: "So the plague was stayed" },
+    { book: "psalms", ref: "106:30", quote: "so the plague was stayed" } ] },
+  { ids: { "1samuel": "samuel", "psalms": "samuel" }, evidence: [
+    { book: "1samuel", ref: "12:18", quote: "So Samuel called unto the LORD" },
+    { book: "psalms", ref: "99:6", quote: "they called upon the LORD, and he answered them" } ] },
+  { ids: { "genesis": "joseph", "psalms": "joseph" }, evidence: [
+    { book: "genesis", ref: "45:5", quote: "ye sold me hither: for God did send me before you" },
+    { book: "psalms", ref: "105:17", quote: "He sent a man before them, even Joseph, who was sold for a servant" } ] },
+  { ids: { "1chronicles": "abraham", "psalms": "abraham" }, evidence: [
+    { book: "1chronicles", ref: "16:16", quote: "Even of the covenant which he made with Abraham, and of his oath unto Isaac" },
+    { book: "psalms", ref: "105:9", quote: "Which covenant he made with Abraham, and his oath unto Isaac" } ] }
 ];
