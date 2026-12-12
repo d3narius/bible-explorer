@@ -1339,5 +1339,29 @@ window.LINKS = [
     { book: "zephaniah", ref: "1:1", quote: "Josiah the son of Amon, king of Judah" } ] },
   { ids: { "2kings": "josiah", "zephaniah": "josiah" }, evidence: [
     { book: "2kings", ref: "21:26", quote: "Josiah his son reigned in his stead" },
-    { book: "zephaniah", ref: "1:1", quote: "Josiah the son of Amon, king of Judah" } ] }
+    { book: "zephaniah", ref: "1:1", quote: "Josiah the son of Amon, king of Judah" } ] },
+  { ids: { "ezra": "haggai", "haggai": "haggai" }, evidence: [
+    { book: "ezra", ref: "5:1", quote: "Haggai the prophet" },
+    { book: "haggai", ref: "1:1", quote: "Haggai the prophet" } ] },
+  { ids: { "ezra": "zechariah", "zechariah": "zechariah" }, evidence: [
+    { book: "ezra", ref: "5:1", quote: "Zechariah the son of Iddo" },
+    { book: "zechariah", ref: "1:1", quote: "Zechariah, the son of Berechiah, the son of Iddo the prophet" } ] },
+  { ids: { "ezra": "zerubbabel", "haggai": "zerubbabel" }, evidence: [
+    { book: "ezra", ref: "5:2", quote: "Zerubbabel the son of Shealtiel" },
+    { book: "haggai", ref: "1:1", quote: "Zerubbabel the son of Shealtiel" } ] },
+  { ids: { "haggai": "zerubbabel", "zechariah": "zerubbabel" }, evidence: [
+    { book: "haggai", ref: "1:14", quote: "the spirit of Zerubbabel the son of Shealtiel" },
+    { book: "zechariah", ref: "4:9", quote: "The hands of Zerubbabel have laid the foundation of this house" } ] },
+  { ids: { "haggai": "joshua", "zechariah": "joshua" }, evidence: [
+    { book: "haggai", ref: "1:1", quote: "Joshua the son of Josedech, the high priest" },
+    { book: "zechariah", ref: "6:11", quote: "Joshua the son of Josedech, the high priest" } ] },
+  { ids: { "ezra": "darius", "haggai": "darius" }, evidence: [
+    { book: "ezra", ref: "4:24", quote: "the second year of the reign of Darius king of Persia" },
+    { book: "haggai", ref: "1:1", quote: "In the second year of Darius the king" } ] },
+  { ids: { "haggai": "darius", "zechariah": "darius" }, evidence: [
+    { book: "haggai", ref: "1:1", quote: "In the second year of Darius the king" },
+    { book: "zechariah", ref: "1:1", quote: "in the second year of Darius" } ] },
+  { ids: { "1kings": "elijah", "malachi": "elijah" }, evidence: [
+    { book: "1kings", ref: "18:36", quote: "Elijah the prophet" },
+    { book: "malachi", ref: "4:5", quote: "Elijah the prophet" } ] }
 ];
