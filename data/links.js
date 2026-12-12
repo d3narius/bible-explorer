@@ -1189,5 +1189,47 @@ window.LINKS = [
     { book: "proverbs", ref: "25:1", quote: "Hezekiah king of Judah" } ] },
   { ids: { "1kings": "solomon", "songofsolomon": "solomon" }, evidence: [
     { book: "1kings", ref: "4:32", quote: "his songs were a thousand and five" },
-    { book: "songofsolomon", ref: "1:1", quote: "The song of songs, which is Solomon's" } ] }
+    { book: "songofsolomon", ref: "1:1", quote: "The song of songs, which is Solomon's" } ] },
+  { ids: { "2kings": "isaiah", "isaiah": "isaiah" }, evidence: [
+    { book: "2kings", ref: "19:20", quote: "Then Isaiah the son of Amoz sent to Hezekiah" },
+    { book: "isaiah", ref: "37:21", quote: "Then Isaiah the son of Amoz sent unto Hezekiah" } ] },
+  { ids: { "2chronicles": "isaiah", "isaiah": "isaiah" }, evidence: [
+    { book: "2chronicles", ref: "32:32", quote: "the vision of Isaiah the prophet, the son of Amoz" },
+    { book: "isaiah", ref: "1:1", quote: "The vision of Isaiah the son of Amoz" } ] },
+  { ids: { "2kings": "hezekiah", "isaiah": "hezekiah" }, evidence: [
+    { book: "2kings", ref: "18:13", quote: "in the fourteenth year of king Hezekiah" },
+    { book: "isaiah", ref: "36:1", quote: "in the fourteenth year of king Hezekiah" } ] },
+  { ids: { "2chronicles": "hezekiah", "isaiah": "hezekiah" }, evidence: [
+    { book: "2chronicles", ref: "32:32", quote: "the acts of Hezekiah, and his goodness, behold, they are written in the vision of Isaiah" },
+    { book: "isaiah", ref: "1:1", quote: "in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah" } ] },
+  { ids: { "2kings": "sennacherib", "isaiah": "sennacherib" }, evidence: [
+    { book: "2kings", ref: "18:13", quote: "did Sennacherib king of Assyria come up against all the fenced cities of Judah" },
+    { book: "isaiah", ref: "36:1", quote: "Sennacherib king of Assyria came up against all the defenced cities of Judah" } ] },
+  { ids: { "2chronicles": "sennacherib", "isaiah": "sennacherib" }, evidence: [
+    { book: "2chronicles", ref: "32:1", quote: "Sennacherib king of Assyria" },
+    { book: "isaiah", ref: "36:1", quote: "Sennacherib king of Assyria" } ] },
+  { ids: { "2kings": "rabshakeh", "isaiah": "rabshakeh" }, evidence: [
+    { book: "2kings", ref: "18:17", quote: "Rabshakeh from Lachish" },
+    { book: "isaiah", ref: "36:2", quote: "Rabshakeh from Lachish" } ] },
+  { ids: { "2kings": "eliakim", "isaiah": "eliakim" }, evidence: [
+    { book: "2kings", ref: "18:18", quote: "Eliakim the son of Hilkiah, which was over the household" },
+    { book: "isaiah", ref: "36:22", quote: "Eliakim, the son of Hilkiah, that was over the household" } ] },
+  { ids: { "2kings": "ahaz", "isaiah": "ahaz" }, evidence: [
+    { book: "2kings", ref: "16:5", quote: "Rezin king of Syria and Pekah son of Remaliah king of Israel came up to Jerusalem to war" },
+    { book: "isaiah", ref: "7:1", quote: "Rezin the king of Syria, and Pekah the son of Remaliah, king of Israel, went up toward Jerusalem to war" } ] },
+  { ids: { "2kings": "rezin", "isaiah": "rezin" }, evidence: [
+    { book: "2kings", ref: "16:5", quote: "Rezin king of Syria" },
+    { book: "isaiah", ref: "7:1", quote: "Rezin the king of Syria" } ] },
+  { ids: { "2kings": "pekah", "isaiah": "pekah" }, evidence: [
+    { book: "2kings", ref: "16:5", quote: "Pekah son of Remaliah king of Israel" },
+    { book: "isaiah", ref: "7:1", quote: "Pekah the son of Remaliah, king of Israel" } ] },
+  { ids: { "2chronicles": "uzziah", "isaiah": "uzziah" }, evidence: [
+    { book: "2chronicles", ref: "26:22", quote: "the acts of Uzziah, first and last, did Isaiah the prophet, the son of Amoz, write" },
+    { book: "isaiah", ref: "1:1", quote: "The vision of Isaiah the son of Amoz, which he saw concerning Judah and Jerusalem in the days of Uzziah" } ] },
+  { ids: { "2chronicles": "ahaz", "isaiah": "ahaz" }, evidence: [
+    { book: "2chronicles", ref: "27:9", quote: "Jotham slept with his fathers, and they buried him in the city of David: and Ahaz his son reigned in his stead" },
+    { book: "isaiah", ref: "7:1", quote: "Ahaz the son of Jotham" } ] },
+  { ids: { "ezra": "cyrus", "isaiah": "cyrus" }, evidence: [
+    { book: "ezra", ref: "1:2", quote: "he hath charged me to build him an house at Jerusalem" },
+    { book: "isaiah", ref: "44:28", quote: "to the temple, Thy foundation shall be laid" } ] }
 ];
