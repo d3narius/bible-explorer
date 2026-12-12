@@ -1231,5 +1231,53 @@ window.LINKS = [
     { book: "isaiah", ref: "7:1", quote: "Ahaz the son of Jotham" } ] },
   { ids: { "ezra": "cyrus", "isaiah": "cyrus" }, evidence: [
     { book: "ezra", ref: "1:2", quote: "he hath charged me to build him an house at Jerusalem" },
-    { book: "isaiah", ref: "44:28", quote: "to the temple, Thy foundation shall be laid" } ] }
+    { book: "isaiah", ref: "44:28", quote: "to the temple, Thy foundation shall be laid" } ] },
+  { ids: { "2chronicles": "jeremiah", "jeremiah": "jeremiah" }, evidence: [
+    { book: "2chronicles", ref: "36:12", quote: "Jeremiah the prophet speaking from the mouth of the LORD" },
+    { book: "jeremiah", ref: "37:2", quote: "the words of the LORD, which he spake by the prophet Jeremiah" } ] },
+  { ids: { "2kings": "zedekiah", "jeremiah": "zedekiah" }, evidence: [
+    { book: "2kings", ref: "24:18", quote: "he reigned eleven years in Jerusalem. And his mother's name was Hamutal" },
+    { book: "jeremiah", ref: "52:1", quote: "he reigned eleven years in Jerusalem. And his mother's name was Hamutal" } ] },
+  { ids: { "2chronicles": "zedekiah", "jeremiah": "zedekiah" }, evidence: [
+    { book: "2chronicles", ref: "36:11", quote: "Zedekiah was one and twenty years old when he began to reign" },
+    { book: "jeremiah", ref: "52:1", quote: "Zedekiah was one and twenty years old when he began to reign" } ] },
+  { ids: { "2kings": "jehoiakim", "jeremiah": "jehoiakim" }, evidence: [
+    { book: "2kings", ref: "24:1", quote: "Nebuchadnezzar king of Babylon came up, and Jehoiakim became his servant" },
+    { book: "jeremiah", ref: "25:1", quote: "the fourth year of Jehoiakim the son of Josiah king of Judah" } ] },
+  { ids: { "2chronicles": "jehoiakim", "jeremiah": "jehoiakim" }, evidence: [
+    { book: "2chronicles", ref: "36:5", quote: "Jehoiakim was twenty and five years old when he began to reign" },
+    { book: "jeremiah", ref: "1:3", quote: "Jehoiakim the son of Josiah king of Judah" } ] },
+  { ids: { "2kings": "josiah", "jeremiah": "josiah" }, evidence: [
+    { book: "2kings", ref: "21:26", quote: "Josiah his son reigned in his stead" },
+    { book: "jeremiah", ref: "1:2", quote: "Josiah the son of Amon king of Judah" } ] },
+  { ids: { "2chronicles": "josiah", "jeremiah": "josiah" }, evidence: [
+    { book: "2chronicles", ref: "35:1", quote: "Josiah kept a passover unto the LORD in Jerusalem" },
+    { book: "jeremiah", ref: "1:2", quote: "Josiah the son of Amon king of Judah" } ] },
+  { ids: { "2kings": "nebuchadnezzar", "jeremiah": "nebuchadnezzar" }, evidence: [
+    { book: "2kings", ref: "24:11", quote: "Nebuchadnezzar king of Babylon came against the city" },
+    { book: "jeremiah", ref: "34:1", quote: "Nebuchadnezzar king of Babylon, and all his army" } ] },
+  { ids: { "2chronicles": "nebuchadnezzar", "jeremiah": "nebuchadnezzar" }, evidence: [
+    { book: "2chronicles", ref: "36:6", quote: "Nebuchadnezzar king of Babylon" },
+    { book: "jeremiah", ref: "27:20", quote: "Nebuchadnezzar king of Babylon" } ] },
+  { ids: { "2kings": "nebuzaradan", "jeremiah": "nebuzaradan" }, evidence: [
+    { book: "2kings", ref: "25:8", quote: "came Nebuzaradan, captain of the guard" },
+    { book: "jeremiah", ref: "52:12", quote: "came Nebuzaradan, captain of the guard" } ] },
+  { ids: { "2kings": "gedaliah", "jeremiah": "gedaliah" }, evidence: [
+    { book: "2kings", ref: "25:22", quote: "Gedaliah the son of Ahikam, the son of Shaphan" },
+    { book: "jeremiah", ref: "40:9", quote: "Gedaliah the son of Ahikam the son of Shaphan" } ] },
+  { ids: { "2kings": "ishmael", "jeremiah": "ishmael" }, evidence: [
+    { book: "2kings", ref: "25:25", quote: "Ishmael the son of Nethaniah, the son of Elishama, of the seed royal" },
+    { book: "jeremiah", ref: "41:1", quote: "Ishmael the son of Nethaniah the son of Elishama, of the seed royal" } ] },
+  { ids: { "2kings": "jehoiachin", "jeremiah": "jehoiachin" }, evidence: [
+    { book: "2kings", ref: "25:27", quote: "the seven and thirtieth year of the captivity of Jehoiachin king of Judah" },
+    { book: "jeremiah", ref: "52:31", quote: "the seven and thirtieth year of the captivity of Jehoiachin king of Judah" } ] },
+  { ids: { "2kings": "evilmerodach", "jeremiah": "evilmerodach" }, evidence: [
+    { book: "2kings", ref: "25:27", quote: "Evilmerodach king of Babylon" },
+    { book: "jeremiah", ref: "52:31", quote: "Evilmerodach king of Babylon" } ] },
+  { ids: { "2kings": "hezekiah", "jeremiah": "hezekiah" }, evidence: [
+    { book: "2kings", ref: "18:1", quote: "Hezekiah the son of Ahaz king of Judah" },
+    { book: "jeremiah", ref: "26:18", quote: "Hezekiah king of Judah" } ] },
+  { ids: { "2kings": "manasseh", "jeremiah": "manasseh" }, evidence: [
+    { book: "2kings", ref: "20:21", quote: "Manasseh his son reigned in his stead" },
+    { book: "jeremiah", ref: "15:4", quote: "Manasseh the son of Hezekiah king of Judah" } ] }
 ];
