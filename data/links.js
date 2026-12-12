@@ -283,5 +283,162 @@ window.LINKS = [
     { book: "acts", ref: "10:5", quote: "Simon, whose surname is Peter" } ] },
   { ids: { mark: "jesus", acts: "jesus" }, evidence: [
     { book: "mark", ref: "16:6", quote: "Ye seek Jesus of Nazareth, which was crucified" },
-    { book: "acts", ref: "2:22", quote: "Jesus of Nazareth" } ] }
+    { book: "acts", ref: "2:22", quote: "Jesus of Nazareth" } ] },
+  { ids: { luke: "jesus", matthew: "jesus" }, evidence: [
+    { book: "luke", ref: "23:38", quote: "THE KING OF THE JEWS" },
+    { book: "matthew", ref: "27:37", quote: "THE KING OF THE JEWS" } ] },
+  { ids: { luke: "jesus", mark: "jesus" }, evidence: [
+    { book: "luke", ref: "23:38", quote: "THE KING OF THE JEWS" },
+    { book: "mark", ref: "15:26", quote: "THE KING OF THE JEWS" } ] },
+  { ids: { luke: "jesus", acts: "jesus" }, evidence: [
+    { book: "luke", ref: "24:19", quote: "Jesus of Nazareth" },
+    { book: "acts", ref: "2:22", quote: "Jesus of Nazareth" } ] },
+  { ids: { luke: "mary", matthew: "mary" }, evidence: [
+    { book: "luke", ref: "1:27", quote: "espoused to a man whose name was Joseph" },
+    { book: "matthew", ref: "1:18", quote: "his mother Mary was espoused to Joseph" } ] },
+  { ids: { luke: "joseph", matthew: "joseph" }, evidence: [
+    { book: "luke", ref: "1:27", quote: "espoused to a man whose name was Joseph" },
+    { book: "matthew", ref: "1:18", quote: "his mother Mary was espoused to Joseph" } ] },
+  { ids: { luke: "peter", matthew: "peter" }, evidence: [
+    { book: "luke", ref: "6:14", quote: "Simon, (whom he also named Peter,) and Andrew his brother" },
+    { book: "matthew", ref: "10:2", quote: "Simon, who is called Peter, and Andrew his brother" } ] },
+  { ids: { luke: "peter", mark: "peter" }, evidence: [
+    { book: "luke", ref: "6:14", quote: "whom he also named Peter" },
+    { book: "mark", ref: "3:16", quote: "Simon he surnamed Peter" } ] },
+  { ids: { luke: "peter", acts: "peter" }, evidence: [
+    { book: "luke", ref: "6:16", quote: "Judas the brother of James" },
+    { book: "luke", ref: "6:15", quote: "James the son of Alphaeus" },
+    { book: "acts", ref: "1:13", quote: "James the son of Alphaeus" },
+    { book: "acts", ref: "1:13", quote: "Judas the brother of James" } ] },
+  { ids: { luke: "andrew", matthew: "andrew" }, evidence: [
+    { book: "luke", ref: "6:14", quote: "Andrew his brother" },
+    { book: "matthew", ref: "10:2", quote: "Andrew his brother" } ] },
+  { ids: { luke: "andrew", mark: "andrew" }, evidence: [
+    { book: "luke", ref: "6:14", quote: "Andrew his brother" },
+    { book: "mark", ref: "1:16", quote: "Andrew his brother" } ] },
+  { ids: { luke: "james-zebedee", mark: "james-zebedee" }, evidence: [
+    { book: "luke", ref: "5:10", quote: "James, and John, the sons of Zebedee" },
+    { book: "mark", ref: "10:35", quote: "James and John, the sons of Zebedee" } ] },
+  { ids: { luke: "john-zebedee", mark: "john-zebedee" }, evidence: [
+    { book: "luke", ref: "5:10", quote: "James, and John, the sons of Zebedee" },
+    { book: "mark", ref: "10:35", quote: "James and John, the sons of Zebedee" } ] },
+  { ids: { luke: "judas", matthew: "judas" }, evidence: [
+    { book: "luke", ref: "22:47", quote: "Judas, one of the twelve" },
+    { book: "matthew", ref: "26:47", quote: "Judas, one of the twelve" } ] },
+  { ids: { luke: "judas", mark: "judas" }, evidence: [
+    { book: "luke", ref: "22:47", quote: "Judas, one of the twelve" },
+    { book: "mark", ref: "14:43", quote: "Judas, one of the twelve" } ] },
+  { ids: { luke: "john-baptist", matthew: "john-baptist" }, evidence: [
+    { book: "luke", ref: "7:28", quote: "a greater prophet than John the Baptist" },
+    { book: "matthew", ref: "11:11", quote: "a greater than John the Baptist" } ] },
+  { ids: { luke: "john-baptist", mark: "john-baptist" }, evidence: [
+    { book: "luke", ref: "9:19", quote: "John the Baptist; but some say, Elias" },
+    { book: "mark", ref: "8:28", quote: "John the Baptist: but some say, Elias" } ] },
+  { ids: { luke: "herod-tetrarch", matthew: "herod-tetrarch" }, evidence: [
+    { book: "luke", ref: "3:19", quote: "Herod the tetrarch" },
+    { book: "luke", ref: "3:19", quote: "his brother Philip's wife" },
+    { book: "matthew", ref: "14:1", quote: "Herod the tetrarch" },
+    { book: "matthew", ref: "14:3", quote: "his brother Philip's wife" } ] },
+  { ids: { luke: "herod-tetrarch", mark: "herod" }, evidence: [
+    { book: "luke", ref: "3:19", quote: "his brother Philip's wife" },
+    { book: "mark", ref: "6:17", quote: "his brother Philip's wife" } ] },
+  { ids: { luke: "pilate", matthew: "pilate" }, evidence: [
+    { book: "luke", ref: "23:3", quote: "Art thou the King of the Jews" },
+    { book: "matthew", ref: "27:11", quote: "Art thou the King of the Jews" } ] },
+  { ids: { luke: "pilate", mark: "pilate" }, evidence: [
+    { book: "luke", ref: "23:3", quote: "Art thou the King of the Jews" },
+    { book: "mark", ref: "15:2", quote: "Art thou the King of the Jews" } ] },
+  { ids: { luke: "barabbas", matthew: "barabbas" }, evidence: [
+    { book: "luke", ref: "23:18", quote: "release unto us Barabbas" },
+    { book: "matthew", ref: "27:17", quote: "release unto you? Barabbas" } ] },
+  { ids: { luke: "barabbas", mark: "barabbas" }, evidence: [
+    { book: "luke", ref: "23:18", quote: "release unto us Barabbas" },
+    { book: "mark", ref: "15:11", quote: "release Barabbas unto them" } ] },
+  { ids: { luke: "simon-cyrene", matthew: "simon-cyrene" }, evidence: [
+    { book: "luke", ref: "23:26", quote: "Simon, a Cyrenian" },
+    { book: "matthew", ref: "27:32", quote: "a man of Cyrene, Simon by name" } ] },
+  { ids: { luke: "simon-cyrene", mark: "simon-cyrene" }, evidence: [
+    { book: "luke", ref: "23:26", quote: "Simon, a Cyrenian" },
+    { book: "mark", ref: "15:21", quote: "Simon a Cyrenian" } ] },
+  { ids: { luke: "joseph-arimathaea", matthew: "joseph-arimathaea" }, evidence: [
+    { book: "luke", ref: "23:52", quote: "begged the body of Jesus" },
+    { book: "matthew", ref: "27:58", quote: "begged the body of Jesus" } ] },
+  { ids: { luke: "joseph-arimathaea", mark: "joseph-arimathaea" }, evidence: [
+    { book: "luke", ref: "23:51", quote: "Arimathaea" },
+    { book: "luke", ref: "23:50", quote: "a man named Joseph" },
+    { book: "mark", ref: "15:43", quote: "Joseph of Arimathaea" } ] },
+  { ids: { luke: "mary-magdalene", matthew: "mary-magdalene" }, evidence: [
+    { book: "luke", ref: "24:10", quote: "Mary Magdalene" },
+    { book: "matthew", ref: "28:1", quote: "Mary Magdalene" } ] },
+  { ids: { luke: "mary-magdalene", mark: "mary-magdalene" }, evidence: [
+    { book: "luke", ref: "24:10", quote: "Mary Magdalene" },
+    { book: "mark", ref: "16:1", quote: "Mary Magdalene" } ] },
+  { ids: { luke: "mary-james", mark: "mary-james" }, evidence: [
+    { book: "luke", ref: "24:10", quote: "Mary the mother of James" },
+    { book: "mark", ref: "16:1", quote: "Mary the mother of James" } ] },
+  { ids: { luke: "devil", matthew: "devil" }, evidence: [
+    { book: "luke", ref: "4:2", quote: "tempted of the devil" },
+    { book: "matthew", ref: "4:1", quote: "tempted of the devil" } ] },
+  { ids: { luke: "devil", mark: "satan" }, evidence: [
+    { book: "luke", ref: "22:3", quote: "Satan" },
+    { book: "mark", ref: "1:13", quote: "tempted of Satan" } ] },
+  { ids: { luke: "elias", matthew: "elias" }, evidence: [
+    { book: "luke", ref: "9:30", quote: "Moses and Elias" },
+    { book: "matthew", ref: "17:3", quote: "Moses and Elias" } ] },
+  { ids: { luke: "elias", mark: "elias" }, evidence: [
+    { book: "luke", ref: "9:30", quote: "Moses and Elias" },
+    { book: "mark", ref: "9:4", quote: "Elias with Moses" } ] },
+  { ids: { luke: "moses", matthew: "moses" }, evidence: [
+    { book: "luke", ref: "9:30", quote: "Moses and Elias" },
+    { book: "matthew", ref: "17:3", quote: "Moses and Elias" } ] },
+  { ids: { luke: "moses", mark: "moses" }, evidence: [
+    { book: "luke", ref: "9:30", quote: "Moses and Elias" },
+    { book: "mark", ref: "9:4", quote: "Elias with Moses" } ] },
+  { ids: { luke: "david", matthew: "david" }, evidence: [
+    { book: "luke", ref: "20:42", quote: "The LORD said unto my Lord" },
+    { book: "matthew", ref: "22:44", quote: "The LORD said unto my Lord" } ] },
+  { ids: { luke: "david", mark: "david" }, evidence: [
+    { book: "luke", ref: "20:42", quote: "The LORD said unto my Lord" },
+    { book: "mark", ref: "12:36", quote: "The LORD said to my Lord" } ] },
+  { ids: { luke: "abraham", matthew: "abraham" }, evidence: [
+    { book: "luke", ref: "20:37", quote: "the God of Abraham" },
+    { book: "matthew", ref: "22:32", quote: "the God of Abraham" } ] },
+  { ids: { luke: "abraham", mark: "abraham" }, evidence: [
+    { book: "luke", ref: "20:37", quote: "the God of Abraham" },
+    { book: "mark", ref: "12:26", quote: "the God of Abraham" } ] },
+  { ids: { luke: "abel", matthew: "abel" }, evidence: [
+    { book: "luke", ref: "11:51", quote: "From the blood of Abel unto the blood of Zacharias" },
+    { book: "matthew", ref: "23:35", quote: "from the blood of righteous Abel unto the blood of Zacharias" } ] },
+  { ids: { luke: "noe", matthew: "noe" }, evidence: [
+    { book: "luke", ref: "17:27", quote: "until the day that Noe entered into the ark" },
+    { book: "matthew", ref: "24:38", quote: "until the day that Noe entered into the ark" } ] },
+  { ids: { luke: "noe", genesis: "noah" }, evidence: [
+    { book: "luke", ref: "17:27", quote: "Noe entered into the ark" },
+    { book: "genesis", ref: "7:7", quote: "Noah went in" },
+    { book: "genesis", ref: "7:7", quote: "into the ark" } ] },
+  { ids: { luke: "lot", genesis: "lot" }, evidence: [
+    { book: "luke", ref: "17:29", quote: "Lot went out of Sodom it rained fire and brimstone from heaven" },
+    { book: "genesis", ref: "19:1", quote: "Lot sat in the gate of Sodom" },
+    { book: "genesis", ref: "19:24", quote: "rained upon Sodom and upon Gomorrah brimstone and fire" } ] },
+  { ids: { luke: "jairus", mark: "jairus" }, evidence: [
+    { book: "luke", ref: "8:41", quote: "a man named Jairus, and he was a ruler of the synagogue" },
+    { book: "mark", ref: "5:22", quote: "one of the rulers of the synagogue, Jairus by name" } ] },
+  { ids: { luke: "legion", mark: "legion" }, evidence: [
+    { book: "luke", ref: "8:30", quote: "Legion" },
+    { book: "mark", ref: "5:9", quote: "My name is Legion" } ] },
+  { ids: { luke: "jesus-family", matthew: "jesus-brethren" }, evidence: [
+    { book: "luke", ref: "8:20", quote: "Thy mother and thy brethren stand without" },
+    { book: "matthew", ref: "12:47", quote: "thy mother and thy brethren stand without" } ] },
+  { ids: { luke: "jesus-family", mark: "jesus-family" }, evidence: [
+    { book: "luke", ref: "8:20", quote: "Thy mother and thy brethren stand without" },
+    { book: "mark", ref: "3:32", quote: "thy mother and thy brethren without" } ] },
+  { ids: { luke: "poor-widow", mark: "poor-widow" }, evidence: [
+    { book: "luke", ref: "21:2", quote: "a certain poor widow casting in thither two mites" },
+    { book: "mark", ref: "12:42", quote: "a certain poor widow, and she threw in two mites" } ] },
+  { ids: { luke: "centurion", matthew: "centurion" }, evidence: [
+    { book: "luke", ref: "7:6", quote: "I am not worthy that thou shouldest enter under my roof" },
+    { book: "matthew", ref: "8:8", quote: "I am not worthy that thou shouldest come under my roof" } ] },
+  { ids: { luke: "levi", mark: "levi" }, evidence: [
+    { book: "luke", ref: "5:27", quote: "sitting at the receipt of custom" },
+    { book: "mark", ref: "2:14", quote: "Levi the son of Alphaeus sitting at the receipt of custom" } ] }
 ];
