@@ -1279,5 +1279,14 @@ window.LINKS = [
     { book: "jeremiah", ref: "26:18", quote: "Hezekiah king of Judah" } ] },
   { ids: { "2kings": "manasseh", "jeremiah": "manasseh" }, evidence: [
     { book: "2kings", ref: "20:21", quote: "Manasseh his son reigned in his stead" },
-    { book: "jeremiah", ref: "15:4", quote: "Manasseh the son of Hezekiah king of Judah" } ] }
+    { book: "jeremiah", ref: "15:4", quote: "Manasseh the son of Hezekiah king of Judah" } ] },
+  { ids: { "2kings": "jehoiachin", "ezekiel": "jehoiachin" }, evidence: [
+    { book: "2kings", ref: "25:27", quote: "the captivity of Jehoiachin king of Judah" },
+    { book: "ezekiel", ref: "1:2", quote: "king Jehoiachin's captivity" } ] },
+  { ids: { "jeremiah": "jehoiachin", "ezekiel": "jehoiachin" }, evidence: [
+    { book: "jeremiah", ref: "52:31", quote: "the captivity of Jehoiachin king of Judah" },
+    { book: "ezekiel", ref: "1:2", quote: "king Jehoiachin's captivity" } ] },
+  { ids: { "jeremiah": "nebuchadrezzar", "ezekiel": "nebuchadrezzar" }, evidence: [
+    { book: "jeremiah", ref: "46:13", quote: "Nebuchadrezzar king of Babylon should come and smite the land of Egypt" },
+    { book: "ezekiel", ref: "29:19", quote: "I will give the land of Egypt unto Nebuchadrezzar king of Babylon" } ] }
 ];
