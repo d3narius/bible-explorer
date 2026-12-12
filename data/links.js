@@ -961,5 +961,185 @@ window.LINKS = [
     { book: "2kings", ref: "8:19", quote: "for David his servant's sake" } ] },
   { ids: { "2kings": "elijah", "luke": "elias" }, evidence: [
     { book: "2kings", ref: "1:10", quote: "let fire come down from heaven, and consume thee and thy fifty" },
-    { book: "luke", ref: "9:54", quote: "fire to come down from heaven, and consume them, even as Elias did" } ] }
+    { book: "luke", ref: "9:54", quote: "fire to come down from heaven, and consume them, even as Elias did" } ] },
+  { ids: { "genesis": "nimrod", "1chronicles": "nimrod" }, evidence: [
+    { book: "genesis", ref: "10:8", quote: "Cush begat Nimrod: he began to be a mighty one in the earth" },
+    { book: "1chronicles", ref: "1:10", quote: "Cush begat Nimrod: he began to be mighty upon the earth" } ] },
+  { ids: { "genesis": "reuben", "1chronicles": "reuben" }, evidence: [
+    { book: "genesis", ref: "49:4", quote: "thou wentest up to thy father's bed; then defiledst thou it" },
+    { book: "1chronicles", ref: "5:1", quote: "he defiled his father's bed" } ] },
+  { ids: { "genesis": "abraham", "1chronicles": "abraham" }, evidence: [
+    { book: "genesis", ref: "17:5", quote: "thy name shall be Abraham" },
+    { book: "1chronicles", ref: "1:27", quote: "Abram; the same is Abraham" } ] },
+  { ids: { "exodus": "aaron", "1chronicles": "aaron" }, evidence: [
+    { book: "exodus", ref: "6:20", quote: "she bare him Aaron and Moses" },
+    { book: "1chronicles", ref: "6:3", quote: "the children of Amram; Aaron, and Moses, and Miriam" } ] },
+  { ids: { "1samuel": "saul", "1chronicles": "saul" }, evidence: [
+    { book: "1samuel", ref: "31:4", quote: "Saul took a sword, and fell upon it" },
+    { book: "1chronicles", ref: "10:4", quote: "So Saul took a sword, and fell upon it" } ] },
+  { ids: { "1samuel": "samuel", "1chronicles": "samuel" }, evidence: [
+    { book: "1samuel", ref: "9:19", quote: "I am the seer" },
+    { book: "1chronicles", ref: "9:22", quote: "Samuel the seer" } ] },
+  { ids: { "2samuel": "david", "1chronicles": "david" }, evidence: [
+    { book: "2samuel", ref: "5:3", quote: "they anointed David king over Israel" },
+    { book: "1chronicles", ref: "11:3", quote: "they anointed David king over Israel" } ] },
+  { ids: { "2samuel": "joab", "1chronicles": "joab" }, evidence: [
+    { book: "2samuel", ref: "8:16", quote: "Joab the son of Zeruiah was over the host" },
+    { book: "1chronicles", ref: "18:15", quote: "Joab the son of Zeruiah was over the host" } ] },
+  { ids: { "2samuel": "abishai", "1chronicles": "abishai" }, evidence: [
+    { book: "2samuel", ref: "23:18", quote: "he lifted up his spear against three hundred" },
+    { book: "1chronicles", ref: "11:20", quote: "lifting up his spear against three hundred" } ] },
+  { ids: { "2samuel": "benaiah", "1chronicles": "benaiah" }, evidence: [
+    { book: "2samuel", ref: "8:18", quote: "Benaiah the son of Jehoiada" },
+    { book: "1chronicles", ref: "18:17", quote: "Benaiah the son of Jehoiada" } ] },
+  { ids: { "2samuel": "nathan", "1chronicles": "nathan" }, evidence: [
+    { book: "2samuel", ref: "12:25", quote: "Nathan the prophet" },
+    { book: "1chronicles", ref: "17:1", quote: "Nathan the prophet" } ] },
+  { ids: { "2samuel": "gad", "1chronicles": "gad" }, evidence: [
+    { book: "2samuel", ref: "24:11", quote: "the prophet Gad, David's seer" },
+    { book: "1chronicles", ref: "21:9", quote: "Gad, David's seer" } ] },
+  { ids: { "2samuel": "hiram", "1chronicles": "hiram" }, evidence: [
+    { book: "2samuel", ref: "5:11", quote: "Hiram king of Tyre sent messengers to David" },
+    { book: "1chronicles", ref: "14:1", quote: "Hiram king of Tyre sent messengers to David" } ] },
+  { ids: { "2samuel": "michal", "1chronicles": "michal" }, evidence: [
+    { book: "2samuel", ref: "6:16", quote: "Michal Saul's daughter looked through a window, and saw king David leaping and dancing" },
+    { book: "1chronicles", ref: "15:29", quote: "Michal the daughter of Saul looking out at a window saw king David dancing" } ] },
+  { ids: { "2samuel": "zadok", "1chronicles": "zadok" }, evidence: [
+    { book: "2samuel", ref: "8:17", quote: "Zadok the son of Ahitub" },
+    { book: "1chronicles", ref: "18:16", quote: "Zadok the son of Ahitub" } ] },
+  { ids: { "2samuel": "hanun", "1chronicles": "hanun" }, evidence: [
+    { book: "2samuel", ref: "10:2", quote: "Hanun the son of Nahash" },
+    { book: "1chronicles", ref: "19:2", quote: "Hanun the son of Nahash" } ] },
+  { ids: { "1kings": "solomon", "1chronicles": "solomon" }, evidence: [
+    { book: "1kings", ref: "2:12", quote: "Then sat Solomon upon the throne of David his father" },
+    { book: "1chronicles", ref: "29:23", quote: "Solomon sat on the throne of the LORD as king instead of David his father" } ] },
+  { ids: { "1chronicles": "david", "2chronicles": "david" }, evidence: [
+    { book: "1chronicles", ref: "15:1", quote: "prepared a place for the ark of God, and pitched for it a tent" },
+    { book: "2chronicles", ref: "1:4", quote: "the place which David had prepared for it: for he had pitched a tent for it at Jerusalem" } ] },
+  { ids: { "1chronicles": "solomon", "2chronicles": "solomon" }, evidence: [
+    { book: "1chronicles", ref: "22:10", quote: "He shall build an house for my name" },
+    { book: "2chronicles", ref: "6:9", quote: "he shall build the house for my name" } ] },
+  { ids: { "1kings": "solomon", "2chronicles": "solomon" }, evidence: [
+    { book: "1kings", ref: "3:5", quote: "Ask what I shall give thee" },
+    { book: "2chronicles", ref: "1:7", quote: "Ask what I shall give thee" } ] },
+  { ids: { "1kings": "sheba", "2chronicles": "sheba" }, evidence: [
+    { book: "1kings", ref: "10:1", quote: "the queen of Sheba heard of the fame of Solomon" },
+    { book: "2chronicles", ref: "9:1", quote: "the queen of Sheba heard of the fame of Solomon" } ] },
+  { ids: { "1kings": "rehoboam", "2chronicles": "rehoboam" }, evidence: [
+    { book: "1kings", ref: "12:14", quote: "I will chastise you with scorpions" },
+    { book: "2chronicles", ref: "10:14", quote: "I will chastise you with scorpions" } ] },
+  { ids: { "1kings": "jeroboam", "2chronicles": "jeroboam" }, evidence: [
+    { book: "1kings", ref: "12:15", quote: "Jeroboam the son of Nebat" },
+    { book: "2chronicles", ref: "10:2", quote: "Jeroboam the son of Nebat" } ] },
+  { ids: { "1kings": "shemaiah", "2chronicles": "shemaiah" }, evidence: [
+    { book: "1kings", ref: "12:22", quote: "Shemaiah the man of God" },
+    { book: "2chronicles", ref: "11:2", quote: "Shemaiah the man of God" } ] },
+  { ids: { "1kings": "shishak", "2chronicles": "shishak" }, evidence: [
+    { book: "1kings", ref: "14:25", quote: "Shishak king of Egypt came up against Jerusalem" },
+    { book: "2chronicles", ref: "12:9", quote: "Shishak king of Egypt came up against Jerusalem" } ] },
+  { ids: { "1kings": "asa", "2chronicles": "asa" }, evidence: [
+    { book: "1kings", ref: "15:13", quote: "Maachah his mother, even her he removed from being queen" },
+    { book: "2chronicles", ref: "15:16", quote: "Maachah the mother of Asa the king, he removed her from being queen" } ] },
+  { ids: { "1kings": "maachah", "2chronicles": "maachah" }, evidence: [
+    { book: "1kings", ref: "15:13", quote: "Maachah his mother, even her he removed from being queen" },
+    { book: "2chronicles", ref: "15:16", quote: "Maachah the mother of Asa the king, he removed her from being queen" } ] },
+  { ids: { "1kings": "baasha", "2chronicles": "baasha" }, evidence: [
+    { book: "1kings", ref: "15:17", quote: "Baasha king of Israel went up against Judah, and built Ramah" },
+    { book: "2chronicles", ref: "16:1", quote: "Baasha king of Israel came up against Judah, and built Ramah" } ] },
+  { ids: { "1kings": "benhadad-tabrimon", "2chronicles": "benhadad" }, evidence: [
+    { book: "1kings", ref: "15:20", quote: "So Benhadad hearkened unto king Asa" },
+    { book: "2chronicles", ref: "16:4", quote: "And Benhadad hearkened unto king Asa" } ] },
+  { ids: { "1kings": "jehoshaphat", "2chronicles": "jehoshaphat" }, evidence: [
+    { book: "1kings", ref: "22:4", quote: "I am as thou art" },
+    { book: "2chronicles", ref: "18:3", quote: "I am as thou art" } ] },
+  { ids: { "1kings": "ahab", "2chronicles": "ahab" }, evidence: [
+    { book: "1kings", ref: "22:34", quote: "smote the king of Israel between the joints of the harness" },
+    { book: "2chronicles", ref: "18:33", quote: "smote the king of Israel between the joints of the harness" } ] },
+  { ids: { "1kings": "micaiah", "2chronicles": "micaiah" }, evidence: [
+    { book: "1kings", ref: "22:28", quote: "If thou return at all in peace, the LORD hath not spoken by me" },
+    { book: "2chronicles", ref: "18:27", quote: "If thou certainly return in peace, then hath not the LORD spoken by me" } ] },
+  { ids: { "1kings": "zedekiah-chenaanah", "2chronicles": "zedekiah-chenaanah" }, evidence: [
+    { book: "1kings", ref: "22:11", quote: "Zedekiah the son of Chenaanah" },
+    { book: "2chronicles", ref: "18:10", quote: "Zedekiah the son of Chenaanah" } ] },
+  { ids: { "1kings": "jehu-hanani", "2chronicles": "jehu-hanani" }, evidence: [
+    { book: "1kings", ref: "16:1", quote: "Jehu the son of Hanani" },
+    { book: "2chronicles", ref: "19:2", quote: "Jehu the son of Hanani" } ] },
+  { ids: { "1kings": "elijah", "2chronicles": "elijah" }, evidence: [
+    { book: "1kings", ref: "18:36", quote: "Elijah the prophet" },
+    { book: "2chronicles", ref: "21:12", quote: "Elijah the prophet" } ] },
+  { ids: { "2kings": "jehoram-judah", "2chronicles": "jehoram" }, evidence: [
+    { book: "2kings", ref: "8:17", quote: "Thirty and two years old was he when he began to reign; and he reigned eight years in Jerusalem" },
+    { book: "2chronicles", ref: "21:5", quote: "Jehoram was thirty and two years old when he began to reign, and he reigned eight years in Jerusalem" } ] },
+  { ids: { "2kings": "ahaziah-judah", "2chronicles": "ahaziah" }, evidence: [
+    { book: "2kings", ref: "8:26", quote: "Athaliah, the daughter of Omri" },
+    { book: "2chronicles", ref: "22:2", quote: "Athaliah the daughter of Omri" } ] },
+  { ids: { "2kings": "athaliah", "2chronicles": "athaliah" }, evidence: [
+    { book: "2kings", ref: "11:1", quote: "destroyed all the seed royal" },
+    { book: "2chronicles", ref: "22:10", quote: "destroyed all the seed royal" } ] },
+  { ids: { "2kings": "jehu", "2chronicles": "jehu" }, evidence: [
+    { book: "2kings", ref: "9:20", quote: "Jehu the son of Nimshi" },
+    { book: "2chronicles", ref: "22:7", quote: "Jehu the son of Nimshi" } ] },
+  { ids: { "2kings": "joash-judah", "2chronicles": "joash" }, evidence: [
+    { book: "2kings", ref: "11:21", quote: "Seven years old was Jehoash when he began to reign" },
+    { book: "2chronicles", ref: "24:1", quote: "Joash was seven years old when he began to reign" } ] },
+  { ids: { "2kings": "jehoiada", "2chronicles": "jehoiada" }, evidence: [
+    { book: "2kings", ref: "11:9", quote: "Jehoiada the priest" },
+    { book: "2chronicles", ref: "23:8", quote: "Jehoiada the priest" } ] },
+  { ids: { "2kings": "amaziah", "2chronicles": "amaziah" }, evidence: [
+    { book: "2kings", ref: "14:9", quote: "The thistle that was in Lebanon sent to the cedar that was in Lebanon" },
+    { book: "2chronicles", ref: "25:18", quote: "The thistle that was in Lebanon sent to the cedar that was in Lebanon" } ] },
+  { ids: { "2kings": "joash-israel", "2chronicles": "joash-israel" }, evidence: [
+    { book: "2kings", ref: "14:9", quote: "The thistle that was in Lebanon sent to the cedar that was in Lebanon" },
+    { book: "2chronicles", ref: "25:18", quote: "The thistle that was in Lebanon sent to the cedar that was in Lebanon" } ] },
+  { ids: { "2kings": "jotham", "2chronicles": "jotham" }, evidence: [
+    { book: "2kings", ref: "15:35", quote: "He built the higher gate of the house of the LORD" },
+    { book: "2chronicles", ref: "27:3", quote: "He built the high gate of the house of the LORD" } ] },
+  { ids: { "2kings": "ahaz", "2chronicles": "ahaz" }, evidence: [
+    { book: "2kings", ref: "16:2", quote: "Twenty years old was Ahaz when he began to reign, and reigned sixteen years in Jerusalem" },
+    { book: "2chronicles", ref: "28:1", quote: "Ahaz was twenty years old when he began to reign, and he reigned sixteen years in Jerusalem" } ] },
+  { ids: { "2kings": "pekah", "2chronicles": "pekah" }, evidence: [
+    { book: "2kings", ref: "15:27", quote: "Pekah the son of Remaliah" },
+    { book: "2chronicles", ref: "28:6", quote: "Pekah the son of Remaliah" } ] },
+  { ids: { "2kings": "hezekiah", "2chronicles": "hezekiah" }, evidence: [
+    { book: "2kings", ref: "20:21", quote: "Hezekiah slept with his fathers" },
+    { book: "2chronicles", ref: "32:33", quote: "Hezekiah slept with his fathers" } ] },
+  { ids: { "2kings": "sennacherib", "2chronicles": "sennacherib" }, evidence: [
+    { book: "2kings", ref: "18:13", quote: "Sennacherib king of Assyria" },
+    { book: "2chronicles", ref: "32:1", quote: "Sennacherib king of Assyria" } ] },
+  { ids: { "2kings": "isaiah", "2chronicles": "isaiah" }, evidence: [
+    { book: "2kings", ref: "19:2", quote: "Isaiah the prophet the son of Amoz" },
+    { book: "2chronicles", ref: "26:22", quote: "Isaiah the prophet, the son of Amoz" } ] },
+  { ids: { "2kings": "manasseh", "2chronicles": "manasseh" }, evidence: [
+    { book: "2kings", ref: "21:1", quote: "Manasseh was twelve years old when he began to reign, and reigned fifty and five years in Jerusalem" },
+    { book: "2chronicles", ref: "33:1", quote: "Manasseh was twelve years old when he began to reign, and he reigned fifty and five years in Jerusalem" } ] },
+  { ids: { "2kings": "amon", "2chronicles": "amon" }, evidence: [
+    { book: "2kings", ref: "21:19", quote: "Amon was twenty and two years old when he began to reign, and he reigned two years in Jerusalem" },
+    { book: "2chronicles", ref: "33:21", quote: "Amon was two and twenty years old when he began to reign, and reigned two years in Jerusalem" } ] },
+  { ids: { "2kings": "josiah", "2chronicles": "josiah" }, evidence: [
+    { book: "2kings", ref: "22:1", quote: "Josiah was eight years old when he began to reign" },
+    { book: "2chronicles", ref: "34:1", quote: "Josiah was eight years old when he began to reign" } ] },
+  { ids: { "2kings": "hilkiah", "2chronicles": "hilkiah" }, evidence: [
+    { book: "2kings", ref: "22:8", quote: "I have found the book of the law in the house of the LORD" },
+    { book: "2chronicles", ref: "34:15", quote: "I have found the book of the law in the house of the LORD" } ] },
+  { ids: { "2kings": "shaphan", "2chronicles": "shaphan" }, evidence: [
+    { book: "2kings", ref: "22:8", quote: "Shaphan the scribe" },
+    { book: "2chronicles", ref: "34:15", quote: "Shaphan the scribe" } ] },
+  { ids: { "2kings": "huldah", "2chronicles": "huldah" }, evidence: [
+    { book: "2kings", ref: "22:14", quote: "Huldah the prophetess" },
+    { book: "2chronicles", ref: "34:22", quote: "Huldah the prophetess" } ] },
+  { ids: { "2kings": "jehoahaz-josiah", "2chronicles": "jehoahaz" }, evidence: [
+    { book: "2kings", ref: "23:31", quote: "Jehoahaz was twenty and three years old when he began to reign; and he reigned three months in Jerusalem" },
+    { book: "2chronicles", ref: "36:2", quote: "Jehoahaz was twenty and three years old when he began to reign, and he reigned three months in Jerusalem" } ] },
+  { ids: { "2kings": "jehoiakim", "2chronicles": "jehoiakim" }, evidence: [
+    { book: "2kings", ref: "23:34", quote: "turned his name to Jehoiakim" },
+    { book: "2chronicles", ref: "36:4", quote: "turned his name to Jehoiakim" } ] },
+  { ids: { "2kings": "nebuchadnezzar", "2chronicles": "nebuchadnezzar" }, evidence: [
+    { book: "2kings", ref: "24:1", quote: "Nebuchadnezzar king of Babylon" },
+    { book: "2chronicles", ref: "36:6", quote: "Nebuchadnezzar king of Babylon" } ] },
+  { ids: { "2kings": "jehoiachin", "2chronicles": "jehoiachin" }, evidence: [
+    { book: "2kings", ref: "24:6", quote: "Jehoiachin his son reigned in his stead" },
+    { book: "2chronicles", ref: "36:8", quote: "Jehoiachin his son reigned in his stead" } ] },
+  { ids: { "2kings": "zedekiah", "2chronicles": "zedekiah" }, evidence: [
+    { book: "2kings", ref: "24:18", quote: "Zedekiah was twenty and one years old when he began to reign, and he reigned eleven years in Jerusalem" },
+    { book: "2chronicles", ref: "36:11", quote: "Zedekiah was one and twenty years old when he began to reign, and reigned eleven years in Jerusalem" } ] }
 ];
