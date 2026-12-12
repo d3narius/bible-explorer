@@ -410,7 +410,7 @@
       if (s.all) p.set("all", "1");
       if (s.merge) p.set("merge", "1");
       if (s.key && ch) p.set("mode", "key");
-      return `#/words${ch ? "/" + ch : ""}${p.toString() ? "?" + p : ""}`;
+      return `#/${B}/words${ch ? "/" + ch : ""}${p.toString() ? "?" + p : ""}`;
     };
     const chs = n ? [n] : V.map(c => c.n);
     const { list, total } = wordCounts(chs, stop, merge);
