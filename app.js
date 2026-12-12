@@ -49,7 +49,7 @@
     for (const k in wcCache) delete wcCache[k];
     store("book", id);
     document.title = BOOK.name + " · Bible explorer";
-    $("#book").value = id;
+    $("#book").innerHTML = esc(BOOKS[id].name) + " <span aria-hidden=\"true\">▾</span>";
     document.querySelectorAll("#nav a").forEach(a => { a.href = "#/" + id + "/" + a.dataset.r + (a.dataset.r === "chapters" ? "/1" : ""); });
     $(".brand").href = "#/" + id + "/timeline";
     // translation switch, shown only when this book has more than one
@@ -324,7 +324,13 @@
         title: CH[o].name, sub: `${shared[o]} shared passage${shared[o] > 1 ? "s" : ""}`, act: "char", arg: o
       }))
     });
-    const others = elsewhere(id);
+    const all = elsewhere(id);
+    // Which other books to show links for; remembered per browser
+    let hidden = new Set(); try { hidden = new Set(JSON.parse(store("hideAlso") || "[]")); } catch (e) {}
+    const others = all.filter(o => !hidden.has(o.b));
+    const alsoPicker = all.length > 1 ? `<h2>Also in other books</h2><p class="muted">Pick which books to show below and in the mind map.</p>
+      <div class="chips" id="also-pick"><button class="chip" data-all="1">All</button><button class="chip" data-all="0">None</button>
+      ${all.map(o => `<button class="chip ${hidden.has(o.b) ? "" : "on"}" data-b="${o.b}" aria-pressed="${!hidden.has(o.b)}">${esc(o.name)}</button>`).join("")}</div>` : "";
     others.forEach(o => branches.push({
       label: `In ${o.name}`, color: "#b45309",
       leaves: o.incs.map(i => ({ title: i.title, sub: o.ref(i.ch, i.v1, i.v2), act: "go", arg: `#/${o.b}/chapters/${i.ch}?v=${i.v1}-${i.v2}` }))
@@ -335,16 +341,24 @@
         ${o.evidence.map(e => `<p class="quote">“${esc(e.quote)}” <a href="#/${e.book}/chapters/${e.ref.split(":")[0]}?v=${e.ref.split(":")[1]}-${e.ref.split(":")[1]}">${esc(BOOKS[e.book].name)} ${e.ref}</a></p>`).join("")}
         <h3>References in ${esc(o.name)}</h3><div class="chips">${o.incs.map(i => `<a class="chip" href="#/${o.b}/chapters/${i.ch}?v=${i.v1}-${i.v2}">${o.ref(i.ch, i.v1, i.v2)}</a>`).join("")}</div></div>`).join("");
     $("#view").innerHTML = `<p class="muted"><a href="#/${B}/characters">All characters</a></p>
-      <h1>${esc(c.name)}</h1><p class="muted">${refLinks(c.role)} · ${charRefs(c)}${others.map(o => ` · also <a href="#/${o.b}/characters/${o.c.id}">${esc(o.span)}</a>`).join("")}</p>
+      <h1>${esc(c.name)}</h1><p class="muted">${refLinks(c.role)} · ${charRefs(c)}${all.map(o => ` · also <a href="#/${o.b}/characters/${o.c.id}">${esc(o.span)}</a>`).join("")}</p>
       <div class="card"><p>${refLinks(c.summary)}</p>
         <div class="stats"><div class="stat"><b>${c.incidents.length}</b><span>incidents</span></div>
         <div class="stat"><b>${c.chapters.length}</b><span>chapters</span></div>
         ${c.aliases.length ? `<div class="stat"><b>${Object.values(c.mentions).reduce((a, b) => a + b, 0)}</b><span>name mentions</span></div>` : ""}</div>
         <h3>Where ${esc(c.name)} appears</h3><div class="spark" style="--n:${V.length}">${spark}</div><div class="spark-lbl" style="--n:${V.length}">${sl}</div>
         <h3>References</h3><div class="chips">${c.incidents.map(i => `<a class="chip" href="#/${B}/chapters/${i.ch}?v=${i.v1}-${i.v2}">${refStr(i.ch, i.v1, i.v2)}</a>`).join("") || '<span class="muted">No curated incidents</span>'}</div></div>
-      ${otherCards}
+      ${alsoPicker}${otherCards}
       <h2>Incident mind map</h2><p class="muted">Passages where ${esc(c.name)} appears, by chapter${others.length ? ", including other books" : ""}. Click one to read it.</p>
       <div class="card">${tree(c.name, c.role, branches)}</div><div id="panel"></div>`;
+    const pick = $("#also-pick");
+    if (pick) pick.addEventListener("click", e => {
+      const btn = e.target.closest("button"); if (!btn) return;
+      if (btn.dataset.all) hidden = new Set(btn.dataset.all === "1" ? [] : all.map(o => o.b));
+      else hidden.has(btn.dataset.b) ? hidden.delete(btn.dataset.b) : hidden.add(btn.dataset.b);
+      store("hideAlso", JSON.stringify([...hidden]));
+      const y = window.scrollY; viewCharacters(id); window.scrollTo(0, y);
+    });
   }
 
   // word frequency
@@ -537,13 +551,42 @@
       ${r.verses.length > 100 ? `<p class="muted">Showing 100 of ${r.verses.length}.</p>` : ""}</div>`;
   }
 
+  // ---------- home: pick a book ----------
+  const CANON = {
+    "Old Testament": ["Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy", "Joshua", "Judges", "Ruth", "1 Samuel", "2 Samuel", "1 Kings", "2 Kings", "1 Chronicles", "2 Chronicles", "Ezra", "Nehemiah", "Esther", "Job", "Psalms", "Proverbs", "Ecclesiastes", "Song of Solomon", "Isaiah", "Jeremiah", "Lamentations", "Ezekiel", "Daniel", "Hosea", "Joel", "Amos", "Obadiah", "Jonah", "Micah", "Nahum", "Habakkuk", "Zephaniah", "Haggai", "Zechariah", "Malachi"],
+    "New Testament": ["Matthew", "Mark", "Luke", "John", "Acts", "Romans", "1 Corinthians", "2 Corinthians", "Galatians", "Ephesians", "Philippians", "Colossians", "1 Thessalonians", "2 Thessalonians", "1 Timothy", "2 Timothy", "Titus", "Philemon", "Hebrews", "James", "1 Peter", "2 Peter", "1 John", "2 John", "3 John", "Jude", "Revelation"]
+  };
+  const bookId = name => name.toLowerCase().replace(/\s+/g, "");
+  function viewHome() {
+    const last = store("book");
+    const tile = name => {
+      const id = bookId(name), b = BOOKS[id], cu = CUR[id];
+      if (!b || !cu) return `<div class="tile off"><b>${esc(name)}</b><span>Not added yet</span></div>`;
+      const n = Object.values(b.versions)[0].chapters.length;
+      return `<a class="tile${id === last ? " last" : ""}" href="#/${id}/timeline"><b>${esc(name)}</b><span>${n} chapter${n > 1 ? "s" : ""} · ${cu.characters.length} characters${id === last ? " · last viewed" : ""}</span></a>`;
+    };
+    const have = Object.values(CANON).flat().filter(n => BOOKS[bookId(n)] && CUR[bookId(n)]).length;
+    $("#view").innerHTML = `<h1>Bible explorer</h1>
+      <p class="muted">${have} of 66 books, King James Version. Pick a book to see its timeline, characters, word frequency, and chapters.</p>
+      <div class="row"><input class="field" id="bf" placeholder="Filter books" style="width:260px" aria-label="Filter books"></div>
+      ${Object.entries(CANON).map(([t, names]) => `<section class="testament"><h2>${t}</h2><div class="grid books">${names.map(n => `<div data-name="${esc(n.toLowerCase())}">${tile(n)}</div>`).join("")}</div></section>`).join("")}`;
+    $("#bf").addEventListener("input", e => {
+      const f = e.target.value.trim().toLowerCase();
+      document.querySelectorAll(".books > div").forEach(d => { d.hidden = !!f && !d.dataset.name.includes(f); });
+      document.querySelectorAll(".testament").forEach(s => { s.hidden = ![...s.querySelectorAll(".books > div")].some(d => !d.hidden); });
+    });
+  }
+
   // ---------- routing ----------
   function route() {
     const h = location.hash.replace(/^#\/?/, "");
     const [path, qs] = h.split("?");
     const parts = path.split("/").map(decodeURIComponent), params = new URLSearchParams(qs || "");
     // Links from before there were several books (#/chapters/5) open Judges
-    const id = CUR[parts[0]] && BOOKS[parts[0]] ? parts.shift() : h ? "judges" : bookIds.includes(store("book")) ? store("book") : bookIds[0];
+    const home = !h;
+    document.body.classList.toggle("home", home);
+    if (home) { if (!B) loadBook(bookIds.includes(store("book")) ? store("book") : bookIds[0]); $("#book").textContent = "Books"; window.scrollTo(0, 0); viewHome(); return; }
+    const id = CUR[parts[0]] && BOOKS[parts[0]] ? parts.shift() : "judges";
     if (id !== B) loadBook(BOOKS[id] ? id : bookIds[0]);
     document.querySelectorAll("#nav a").forEach(a => a.classList.toggle("on", a.dataset.r === parts[0]));
     if (parts[0] !== "search") $("#q").value = $("#q").value && document.activeElement === $("#q") ? $("#q").value : "";
@@ -604,11 +647,5 @@
 
   // translation and book switches; loadBook fills in the options
   $("#ver").addEventListener("change", e => { store("ver", e.target.value); loadBook(B); route(); });
-  $("#book").innerHTML = bookIds.map(b => `<option value="${b}">${esc(BOOKS[b].name)}</option>`).join("");
-  $("#book").addEventListener("change", e => {
-    const view = (location.hash.match(/^#\/(?:[a-z]+\/)?(timeline|characters|words|chapters)/) || [])[1] || "timeline";
-    location.hash = "#/" + e.target.value + "/" + view + (view === "chapters" ? "/1" : "");
-  });
-
   route();
 })();

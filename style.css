@@ -153,3 +153,13 @@ mark { background: #fff3c4; padding: 0 1px; border-radius: 2px; }
   .verses { font-size: 16px; }
   h1 { font-size: 20px; }
 }
+
+/* home page and book button */
+.bookbtn { white-space: nowrap; color: var(--text); text-decoration: none; }
+.bookbtn:hover { border-color: var(--accent); text-decoration: none; }
+body.home #nav, body.home .search { visibility: hidden; }
+.grid.books { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
+.books > div > .tile { height: 100%; }
+.tile.off { opacity: .5; cursor: default; }
+.tile.off:hover { border-color: var(--line); }
+.tile.last { border-color: var(--accent); }
