@@ -827,5 +827,17 @@ window.LINKS = [
     { book: "luke", ref: "17:29", quote: "Lot went out of Sodom" } ] },
   { ids: { "2peter": "balaam", "numbers": "balaam" }, evidence: [
     { book: "2peter", ref: "2:16", quote: "the dumb ass speaking with man's voice" },
-    { book: "numbers", ref: "22:28", quote: "the LORD opened the mouth of the ass, and she said unto Balaam" } ] }
+    { book: "numbers", ref: "22:28", quote: "the LORD opened the mouth of the ass, and she said unto Balaam" } ] },
+  { ids: { "1john": "cain", "genesis": "cain" }, evidence: [
+    { book: "1john", ref: "3:12", quote: "Cain, who was of that wicked one, and slew his brother" },
+    { book: "genesis", ref: "4:8", quote: "Cain rose up against Abel his brother, and slew him" } ] },
+  { ids: { "1john": "jesus", "john": "jesus" }, evidence: [
+    { book: "1john", ref: "4:9", quote: "God sent his only begotten Son into the world" },
+    { book: "john", ref: "3:16", quote: "he gave his only begotten Son" } ] },
+  { ids: { "2john": "jesus", "1john": "jesus" }, evidence: [
+    { book: "2john", ref: "1:7", quote: "confess not that Jesus Christ is come in the flesh" },
+    { book: "1john", ref: "4:3", quote: "confesseth not that Jesus Christ is come in the flesh" } ] },
+  { ids: { "1john": "devil", "john": "devil" }, evidence: [
+    { book: "1john", ref: "3:8", quote: "the devil sinneth from the beginning" },
+    { book: "john", ref: "8:44", quote: "He was a murderer from the beginning" } ] }
 ];
