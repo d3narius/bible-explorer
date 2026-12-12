@@ -178,5 +178,35 @@ window.LINKS = [
     { book: "hebrews", ref: "11:22", quote: "gave commandment concerning his bones" } ] },
   { ids: { joshua: "rahab", hebrews: "rahab" }, evidence: [
     { book: "joshua", ref: "6:25", quote: "Rahab the harlot" },
-    { book: "hebrews", ref: "11:31", quote: "the harlot Rahab" } ] }
+    { book: "hebrews", ref: "11:31", quote: "the harlot Rahab" } ] },
+  { ids: { matthew: "jesus", acts: "jesus" }, evidence: [
+    { book: "matthew", ref: "26:71", quote: "This fellow was also with Jesus of Nazareth" },
+    { book: "acts", ref: "2:22", quote: "Jesus of Nazareth" } ] },
+  { ids: { matthew: "jesus", hebrews: "jesus" }, evidence: [
+    { book: "matthew", ref: "26:28", quote: "this is my blood of the new testament" },
+    { book: "hebrews", ref: "9:15", quote: "he is the mediator of the new testament" } ] },
+  { ids: { matthew: "peter", acts: "peter" }, evidence: [
+    { book: "matthew", ref: "10:2", quote: "Simon, who is called Peter, and Andrew his brother" },
+    { book: "matthew", ref: "10:3", quote: "James the son of Alphaeus" },
+    { book: "acts", ref: "1:13", quote: "Peter, and James, and John, and Andrew" },
+    { book: "acts", ref: "1:13", quote: "James the son of Alphaeus" } ] },
+  { ids: { matthew: "judas", acts: "judas" }, evidence: [
+    { book: "matthew", ref: "27:8", quote: "that field was called, The field of blood" },
+    { book: "acts", ref: "1:19", quote: "that field is called in their proper tongue, Aceldama, that is to say, The field of blood" } ] },
+  { ids: { matthew: "james-zebedee", acts: "james-brother-of-john" }, evidence: [
+    { book: "matthew", ref: "10:2", quote: "James the son of Zebedee, and John his brother" },
+    { book: "acts", ref: "12:2", quote: "James the brother of John" } ] },
+  { ids: { matthew: "abraham", genesis: "abraham" }, evidence: [
+    { book: "matthew", ref: "1:2", quote: "Abraham begat Isaac" },
+    { book: "genesis", ref: "25:19", quote: "Abraham begat Isaac" } ] },
+  { ids: { matthew: "abraham", acts: "abraham" }, evidence: [
+    { book: "matthew", ref: "22:32", quote: "I am the God of Abraham, and the God of Isaac, and the God of Jacob" },
+    { book: "acts", ref: "7:32", quote: "the God of Abraham, and the God of Isaac, and the God of Jacob" } ] },
+  { ids: { matthew: "noe", genesis: "noah" }, evidence: [
+    { book: "matthew", ref: "24:38", quote: "until the day that Noe entered into the ark" },
+    { book: "genesis", ref: "7:7", quote: "Noah went in" },
+    { book: "genesis", ref: "7:7", quote: "into the ark" } ] },
+  { ids: { matthew: "abel", hebrews: "abel" }, evidence: [
+    { book: "matthew", ref: "23:35", quote: "the blood of righteous Abel" },
+    { book: "hebrews", ref: "11:4", quote: "he obtained witness that he was righteous" } ] }
 ];
