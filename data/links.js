@@ -1141,5 +1141,17 @@ window.LINKS = [
     { book: "2chronicles", ref: "36:8", quote: "Jehoiachin his son reigned in his stead" } ] },
   { ids: { "2kings": "zedekiah", "2chronicles": "zedekiah" }, evidence: [
     { book: "2kings", ref: "24:18", quote: "Zedekiah was twenty and one years old when he began to reign, and he reigned eleven years in Jerusalem" },
-    { book: "2chronicles", ref: "36:11", quote: "Zedekiah was one and twenty years old when he began to reign, and reigned eleven years in Jerusalem" } ] }
+    { book: "2chronicles", ref: "36:11", quote: "Zedekiah was one and twenty years old when he began to reign, and reigned eleven years in Jerusalem" } ] },
+  { ids: { "2chronicles": "cyrus", "ezra": "cyrus" }, evidence: [
+    { book: "2chronicles", ref: "36:22", quote: "the LORD stirred up the spirit of Cyrus king of Persia" },
+    { book: "ezra", ref: "1:1", quote: "the LORD stirred up the spirit of Cyrus king of Persia" } ] },
+  { ids: { "ezra": "zerubbabel", "nehemiah": "zerubbabel" }, evidence: [
+    { book: "ezra", ref: "3:2", quote: "Zerubbabel the son of Shealtiel" },
+    { book: "nehemiah", ref: "12:1", quote: "Zerubbabel the son of Shealtiel" } ] },
+  { ids: { "ezra": "ezra", "nehemiah": "ezra" }, evidence: [
+    { book: "ezra", ref: "7:11", quote: "Ezra the priest, the scribe" },
+    { book: "nehemiah", ref: "12:26", quote: "Ezra the priest, the scribe" } ] },
+  { ids: { "ezra": "artaxerxes", "nehemiah": "artaxerxes" }, evidence: [
+    { book: "ezra", ref: "7:7", quote: "Artaxerxes the king" },
+    { book: "nehemiah", ref: "2:1", quote: "Artaxerxes the king" } ] }
 ];
