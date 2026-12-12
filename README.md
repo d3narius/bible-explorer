@@ -1,6 +1,6 @@
 # Bible explorer
 
-An interactive study site for books of the Bible, using the King James Version text. It covers Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, and Judges from the Old Testament, and Acts and Hebrews from the New Testament. Pick a book from the menu at the top.
+An interactive study site for books of the Bible, using the King James Version text. It covers Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, and Judges from the Old Testament, and all 27 books of the New Testament. The home page lists all 66 books by testament, with a filter; pick a book there, or from the book button at the top of any page.
 
 **Live site:** https://d3narius.github.io/bible-explorer/
 
@@ -12,10 +12,12 @@ The earlier Judges-only site is still at https://d3narius.github.io/judges-explo
   - Judges: every period whose length the text states, placed one after another in book order. The scale counts stated years, not dates.
   - Lives drawn to scale, wherever the text states how they connect: Adam to Noah, Shem to Terah, Abraham to Jacob, and Joseph (Genesis); Aaron and Moses (Exodus, Numbers, Deuteronomy); Caleb (Joshua); and Moses in Stephen's words (Acts 7:23, 7:30). Every position is a sum of years the text states, such as a father's age when he begat a son, and hovering or tapping a bar shows the verses and the arithmetic. Each chart stops where the text gives no stated link, and says why: Shem's birth is "two years after the flood" without saying from its start or its end (Genesis 11:10); Terah begat Abram, Nahor, and Haran at seventy (11:26) without saying which was born then; Jacob's age at Joseph's birth is not stated.
   - Other books, and below the charts: lengths of time, ages, lifespans, and dates the text states, grouped and each shown on its own with its verse. Bars compare only entries in the same unit.
-- **Characters**: people in each book (in Hebrews, the people it names; their profiles say what Hebrews says of them), each with a short profile, a chart of where they appear by chapter, verse references, and a mind map of the passages they appear in. A person who is also in another book gets an "Also in" section with their references there (see [Cross-book links](#cross-book-links)).
+- **Characters**: people in each book (in the letters and Revelation, the people they name; profiles of Old Testament people say what the letter says of them), each with a short profile, a chart of where they appear by chapter, verse references, and a mind map of the passages they appear in. A person who is also in another book gets an "Also in" section with their references there (see [Cross-book links](#cross-book-links)). When a person is linked to more than one other book, buttons above those sections choose which books to show, in the sections and in the mind map; the choice is remembered in the browser.
 - **Word frequency** for a whole book or any chapter, shown as a word cloud and a top-25 list. Options to hide common words, merge plurals, and show the words most distinctive to a chapter. Click a word to see every verse that uses it.
 - **Chapter maps** linking each chapter's incidents, people, places, and neighboring chapters, with the full chapter text below.
 - **Search** across the current book's verses (whole-word matching), characters, and places.
+
+In the letters and Revelation the "incidents" are the sections of the text, in its order, each with a summary in the text's own words.
 
 The site is plain HTML, CSS, and JavaScript with no dependencies or build step, and works on phones and desktops. Links from the Judges-only site, such as `#/chapters/5`, open the same page in Judges.
 
@@ -51,38 +53,19 @@ Then open http://localhost:8000.
 
 A character is linked across two books only when both books describe them in the same or matching words. The wording from each book is shown on the character page with its verse, and every quoted phrase is checked against the KJV verse. Links are made between pairs of books:
 
-| Person | Books linked |
-| --- | --- |
-| Moses | Exodus–Leviticus, Leviticus–Numbers, Numbers–Deuteronomy, Deuteronomy–Joshua |
-| Aaron | Exodus–Leviticus, Leviticus–Numbers, Numbers–Deuteronomy |
-| Joshua | Exodus–Numbers, Numbers–Deuteronomy, Deuteronomy–Joshua, Joshua–Judges |
-| Caleb | Numbers–Deuteronomy, Deuteronomy–Joshua, Joshua–Judges |
-| Eleazar | Exodus–Leviticus, Leviticus–Numbers, Numbers–Deuteronomy, Deuteronomy–Joshua |
-| Ithamar, Nadab, Abihu | Exodus–Leviticus, Leviticus–Numbers |
-| Miriam | Exodus–Numbers |
-| Phinehas | Numbers–Joshua, Numbers–Judges, Joshua–Judges |
-| Balaam | Numbers–Deuteronomy, Deuteronomy–Joshua |
-| Balak | Numbers–Joshua |
-| Sihon, Og | Numbers–Deuteronomy, Deuteronomy–Joshua |
-| Dathan and Abiram | Numbers–Deuteronomy |
-| Daughters of Zelophehad | Numbers–Joshua |
-| Othniel, Achsah | Joshua–Judges |
-| Moses (New Testament) | Exodus–Acts, Exodus–Hebrews, Numbers–Hebrews, Acts–Hebrews |
-| Aaron (New Testament) | Exodus–Acts, Numbers–Hebrews |
-| Abraham | Genesis–Acts, Genesis–Hebrews |
-| Joseph | Genesis–Acts, Genesis–Hebrews |
-| Jesus | Acts–Hebrews |
-| Melchizedek (Melchisedec in Hebrews), Isaac, Esau, Abel, Enoch, Noah, Sarah (Sara in Hebrews) | Genesis–Hebrews |
-| Rahab | Joshua–Hebrews |
+There are 275 links. Most join the same person across the gospels, Acts, and the letters, or join an Old Testament person to a New Testament book that quotes or describes them (for example Abraham, Genesis 15:6 and Romans 4:3; Rahab, Joshua 6:25, Hebrews 11:31, and James 2:25; Balaam, Numbers 22:28 and 2 Peter 2:16). The full list, with the quoted words, is in `data/links.js`.
 
 A shared name alone is not enough:
 
 - Jabin stays unlinked: Joshua 11:1 has "Jabin king of Hazor" and Judges 4:2 has "Jabin king of Canaan, that reigned in Hazor", but neither book says they are the same man.
 - Within Genesis and Exodus, people who share a name or title are kept apart unless the text joins them: the two men called Enoch and the two called Lamech, Abimelech of Gerar in Abraham's day and in Isaac's, the Pharaoh of Abram's day and of Joseph's, and the king of Egypt of Exodus 1–2 (who dies in 2:23) and the Pharaoh of the plagues. Moses' sister in Exodus 2:4 is not named, so she is not joined to Miriam, and Reuel (Exodus 2:18) is not joined to Jethro (Exodus 3:1).
 - In Acts, people who share a name are kept apart unless the text joins them: the three men called Ananias (5:1, 9:10, 23:2), Philip one of the seven (6:5, 21:8) and Philip who preached in Samaria (8:5), James the brother of John (12:2) and the James of 15:13 and 21:18, the Agabus of 11:28 and of 21:10, Herod the king (12:1), and Gamaliel (5:34 and 22:3). Saul and Paul are one person, as 13:9 states ("Saul, (who also is called Paul,)").
-- Timotheus (Acts 16:1) and "our brother Timothy" (Hebrews 13:23) are not linked: the names are spelled differently and neither book describes him in matching words.
+- Timotheus and Timothy are spelled differently and no verse joins the two spellings, so they are kept apart, even within 2 Corinthians (1:1 and 1:19). Timothy is linked where the words match ("Timothy our brother", 2 Corinthians 1:1 and Philemon 1:1; "our brother Timothy", Hebrews 13:23), and Timotheus likewise.
+- The gospels name several men called John, James, Simon, Judas, Joseph, and Herod, and several women called Mary. Each is kept apart unless the text joins them; for example, in Matthew, Mark, and Luke, John the son of Zebedee is the John called with his brother James, and in the Gospel of John the mother of Jesus is not named. Levi (Mark 2:14, Luke 5:27) is not joined to Matthew (Matthew 9:9), and Cephas is not joined to Peter outside John 1:42, which joins them.
+- Many names in the letters appear in more than one letter or in Acts without matching descriptions (Gaius, Erastus, Marcus, Aristarchus, Silvanus and Silas, Prisca and Priscilla); these stay unlinked.
+- In Revelation the Lamb, one like unto the Son of man, and he that sat upon the white horse are each listed as the text describes them; the dragon is joined to the Devil and Satan because 12:9 and 20:2 say so.
 
 ## Sources and notes
 
-- Scripture text: King James Version (Authorized Version), public domain outside the United Kingdom. Text taken from [gratis.bible](https://gratis.bible/en/kjv/), which has no section headings or footnotes. A sample of Joshua and Judges was compared with the earlier christianity.com text: the words matched in every verse, and the only differences were LORD printed in capitals.
+- Scripture text: King James Version (Authorized Version), public domain outside the United Kingdom. Text taken from [gratis.bible](https://gratis.bible/en/kjv/), which has no section headings or footnotes. gratis.bible has no text for the one-chapter books Philemon, 2 John, 3 John, and Jude; their KJV text comes from [christianity.com](https://www.christianity.com/bible/kjv/), with its section headings and footnote markers removed. The New Testament has 7,957 verses, matching the standard KJV count. A sample of Joshua and Judges was compared with the earlier christianity.com text: the words matched in every verse, and the only differences were LORD printed in capitals.
 - Character profiles, incident summaries, chapter summaries, and timeline entries are paraphrases of the KJV text written for this site. Each statement cites the verse it comes from, and nothing is included that the text does not state. Every timeline entry and every step in a scaled chart quotes the words of its verse, and the stated number is checked against those words.

@@ -839,5 +839,22 @@ window.LINKS = [
     { book: "1john", ref: "4:3", quote: "confesseth not that Jesus Christ is come in the flesh" } ] },
   { ids: { "1john": "devil", "john": "devil" }, evidence: [
     { book: "1john", ref: "3:8", quote: "the devil sinneth from the beginning" },
-    { book: "john", ref: "8:44", quote: "He was a murderer from the beginning" } ] }
+    { book: "john", ref: "8:44", quote: "He was a murderer from the beginning" } ] },
+  { ids: { "revelation": "michael", "jude": "michael" }, evidence: [
+    { book: "revelation", ref: "12:7", quote: "Michael and his angels fought against the dragon" },
+    { book: "revelation", ref: "12:9", quote: "called the Devil" },
+    { book: "jude", ref: "1:9", quote: "Michael the archangel, when contending with the devil" } ] },
+  { ids: { "revelation": "dragon", "jude": "devil" }, evidence: [
+    { book: "revelation", ref: "12:7", quote: "Michael and his angels fought against the dragon" },
+    { book: "revelation", ref: "12:9", quote: "called the Devil" },
+    { book: "jude", ref: "1:9", quote: "Michael the archangel, when contending with the devil" } ] },
+  { ids: { "revelation": "dragon", "genesis": "serpent" }, evidence: [
+    { book: "revelation", ref: "20:2", quote: "that old serpent, which is the Devil" },
+    { book: "genesis", ref: "3:1", quote: "the serpent was more subtil than any beast of the field" } ] },
+  { ids: { "revelation": "balaam", "numbers": "balaam" }, evidence: [
+    { book: "revelation", ref: "2:14", quote: "Balaam, who taught Balac to cast a stumblingblock before the children of Israel" },
+    { book: "numbers", ref: "31:16", quote: "the children of Israel, through the counsel of Balaam" } ] },
+  { ids: { "revelation": "moses", "exodus": "moses" }, evidence: [
+    { book: "revelation", ref: "15:3", quote: "the song of Moses the servant of God" },
+    { book: "exodus", ref: "15:1", quote: "Then sang Moses and the children of Israel this song" } ] }
 ];
