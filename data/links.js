@@ -440,5 +440,137 @@ window.LINKS = [
     { book: "matthew", ref: "8:8", quote: "I am not worthy that thou shouldest come under my roof" } ] },
   { ids: { luke: "levi", mark: "levi" }, evidence: [
     { book: "luke", ref: "5:27", quote: "sitting at the receipt of custom" },
-    { book: "mark", ref: "2:14", quote: "Levi the son of Alphaeus sitting at the receipt of custom" } ] }
+    { book: "mark", ref: "2:14", quote: "Levi the son of Alphaeus sitting at the receipt of custom" } ] },
+  { ids: { john: "jesus", matthew: "jesus" }, evidence: [
+    { book: "john", ref: "19:19", quote: "THE KING OF THE JEWS" },
+    { book: "matthew", ref: "27:37", quote: "THE KING OF THE JEWS" } ] },
+  { ids: { john: "jesus", mark: "jesus" }, evidence: [
+    { book: "john", ref: "19:19", quote: "THE KING OF THE JEWS" },
+    { book: "mark", ref: "15:26", quote: "THE KING OF THE JEWS" } ] },
+  { ids: { john: "jesus", luke: "jesus" }, evidence: [
+    { book: "john", ref: "19:19", quote: "THE KING OF THE JEWS" },
+    { book: "luke", ref: "23:38", quote: "THE KING OF THE JEWS" } ] },
+  { ids: { john: "jesus", acts: "jesus" }, evidence: [
+    { book: "john", ref: "18:5", quote: "Jesus of Nazareth" },
+    { book: "acts", ref: "2:22", quote: "Jesus of Nazareth" } ] },
+  { ids: { john: "john-baptist", matthew: "john-baptist" }, evidence: [
+    { book: "john", ref: "1:23", quote: "the voice of one crying in the wilderness" },
+    { book: "matthew", ref: "3:3", quote: "The voice of one crying in the wilderness" } ] },
+  { ids: { john: "john-baptist", mark: "john-baptist" }, evidence: [
+    { book: "john", ref: "1:23", quote: "the voice of one crying in the wilderness" },
+    { book: "mark", ref: "1:3", quote: "The voice of one crying in the wilderness" } ] },
+  { ids: { john: "john-baptist", luke: "john-baptist" }, evidence: [
+    { book: "john", ref: "1:23", quote: "the voice of one crying in the wilderness" },
+    { book: "luke", ref: "3:4", quote: "The voice of one crying in the wilderness" } ] },
+  { ids: { john: "peter", matthew: "peter" }, evidence: [
+    { book: "john", ref: "1:40", quote: "Andrew, Simon Peter's brother" },
+    { book: "matthew", ref: "10:2", quote: "Simon, who is called Peter, and Andrew his brother" } ] },
+  { ids: { john: "peter", mark: "peter" }, evidence: [
+    { book: "john", ref: "1:40", quote: "Andrew, Simon Peter's brother" },
+    { book: "mark", ref: "1:16", quote: "Simon and Andrew his brother" } ] },
+  { ids: { john: "peter", luke: "peter" }, evidence: [
+    { book: "john", ref: "1:40", quote: "Andrew, Simon Peter's brother" },
+    { book: "luke", ref: "6:14", quote: "Simon, (whom he also named Peter,) and Andrew his brother" } ] },
+  { ids: { john: "peter", acts: "peter" }, evidence: [
+    { book: "john", ref: "1:40", quote: "Simon Peter" },
+    { book: "acts", ref: "10:32", quote: "Simon, whose surname is Peter" } ] },
+  { ids: { john: "andrew", matthew: "andrew" }, evidence: [
+    { book: "john", ref: "1:40", quote: "Andrew, Simon Peter's brother" },
+    { book: "matthew", ref: "10:2", quote: "Andrew his brother" } ] },
+  { ids: { john: "andrew", mark: "andrew" }, evidence: [
+    { book: "john", ref: "1:40", quote: "Andrew, Simon Peter's brother" },
+    { book: "mark", ref: "1:16", quote: "Andrew his brother" } ] },
+  { ids: { john: "andrew", luke: "andrew" }, evidence: [
+    { book: "john", ref: "1:40", quote: "Andrew, Simon Peter's brother" },
+    { book: "luke", ref: "6:14", quote: "Andrew his brother" } ] },
+  { ids: { john: "judas", matthew: "judas" }, evidence: [
+    { book: "john", ref: "6:71", quote: "Judas Iscariot" },
+    { book: "matthew", ref: "10:4", quote: "Judas Iscariot" } ] },
+  { ids: { john: "judas", mark: "judas" }, evidence: [
+    { book: "john", ref: "6:71", quote: "Judas Iscariot" },
+    { book: "mark", ref: "3:19", quote: "Judas Iscariot" } ] },
+  { ids: { john: "judas", luke: "judas" }, evidence: [
+    { book: "john", ref: "6:71", quote: "Judas Iscariot" },
+    { book: "luke", ref: "6:16", quote: "Judas Iscariot" } ] },
+  { ids: { john: "caiaphas", matthew: "caiaphas" }, evidence: [
+    { book: "john", ref: "18:24", quote: "Caiaphas the high priest" },
+    { book: "matthew", ref: "26:57", quote: "Caiaphas the high priest" } ] },
+  { ids: { john: "pilate", matthew: "pilate" }, evidence: [
+    { book: "john", ref: "18:33", quote: "Art thou the King of the Jews" },
+    { book: "matthew", ref: "27:11", quote: "Art thou the King of the Jews" } ] },
+  { ids: { john: "pilate", mark: "pilate" }, evidence: [
+    { book: "john", ref: "18:33", quote: "Art thou the King of the Jews" },
+    { book: "mark", ref: "15:2", quote: "Art thou the King of the Jews" } ] },
+  { ids: { john: "pilate", luke: "pilate" }, evidence: [
+    { book: "john", ref: "18:33", quote: "Art thou the King of the Jews" },
+    { book: "luke", ref: "23:3", quote: "Art thou the King of the Jews" } ] },
+  { ids: { john: "barabbas", matthew: "barabbas" }, evidence: [
+    { book: "john", ref: "18:39", quote: "release unto you one at the passover" },
+    { book: "matthew", ref: "27:15", quote: "release unto the people a prisoner" } ] },
+  { ids: { john: "barabbas", mark: "barabbas" }, evidence: [
+    { book: "john", ref: "18:39", quote: "release unto you one at the passover" },
+    { book: "mark", ref: "15:6", quote: "he released unto them one prisoner" } ] },
+  { ids: { john: "barabbas", luke: "barabbas" }, evidence: [
+    { book: "john", ref: "18:39", quote: "release unto you one at the passover" },
+    { book: "luke", ref: "23:17", quote: "he must release one unto them at the feast" } ] },
+  { ids: { john: "joseph-arimathaea", matthew: "joseph-arimathaea" }, evidence: [
+    { book: "john", ref: "19:38", quote: "Joseph of Arimathaea" },
+    { book: "matthew", ref: "27:57", quote: "of Arimathaea, named Joseph" } ] },
+  { ids: { john: "joseph-arimathaea", mark: "joseph-arimathaea" }, evidence: [
+    { book: "john", ref: "19:38", quote: "Joseph of Arimathaea" },
+    { book: "mark", ref: "15:43", quote: "Joseph of Arimathaea" } ] },
+  { ids: { john: "joseph-arimathaea", luke: "joseph-arimathaea" }, evidence: [
+    { book: "john", ref: "19:38", quote: "the body of Jesus" },
+    { book: "luke", ref: "23:52", quote: "begged the body of Jesus" },
+    { book: "luke", ref: "23:51", quote: "Arimathaea" } ] },
+  { ids: { john: "mary-magdalene", matthew: "mary-magdalene" }, evidence: [
+    { book: "john", ref: "20:1", quote: "Mary Magdalene" },
+    { book: "matthew", ref: "28:1", quote: "Mary Magdalene" } ] },
+  { ids: { john: "mary-magdalene", mark: "mary-magdalene" }, evidence: [
+    { book: "john", ref: "20:1", quote: "Mary Magdalene" },
+    { book: "mark", ref: "16:9", quote: "Mary Magdalene" } ] },
+  { ids: { john: "mary-magdalene", luke: "mary-magdalene" }, evidence: [
+    { book: "john", ref: "19:25", quote: "Mary Magdalene" },
+    { book: "luke", ref: "24:10", quote: "Mary Magdalene" } ] },
+  { ids: { john: "abraham", matthew: "abraham" }, evidence: [
+    { book: "john", ref: "8:39", quote: "Abraham is our father" },
+    { book: "matthew", ref: "3:9", quote: "We have Abraham to our father" } ] },
+  { ids: { john: "abraham", luke: "abraham" }, evidence: [
+    { book: "john", ref: "8:39", quote: "Abraham is our father" },
+    { book: "luke", ref: "3:8", quote: "We have Abraham to our father" } ] },
+  { ids: { john: "david", luke: "david" }, evidence: [
+    { book: "john", ref: "7:42", quote: "out of the town of Bethlehem, where David was" },
+    { book: "luke", ref: "2:4", quote: "the city of David, which is called Bethlehem" } ] },
+  { ids: { john: "devil", luke: "devil" }, evidence: [
+    { book: "john", ref: "13:27", quote: "Satan entered into him" },
+    { book: "luke", ref: "22:3", quote: "Then entered Satan into Judas" } ] },
+  { ids: { john: "martha", luke: "martha" }, evidence: [
+    { book: "john", ref: "11:1", quote: "Mary and her sister Martha" },
+    { book: "luke", ref: "10:38", quote: "a certain woman named Martha" },
+    { book: "luke", ref: "10:39", quote: "she had a sister called Mary" } ] },
+  { ids: { john: "mary-bethany", luke: "mary-bethany" }, evidence: [
+    { book: "john", ref: "11:1", quote: "Mary and her sister Martha" },
+    { book: "luke", ref: "10:38", quote: "a certain woman named Martha" },
+    { book: "luke", ref: "10:39", quote: "she had a sister called Mary" } ] },
+  { ids: { john: "jesus-brethren", matthew: "jesus-brethren" }, evidence: [
+    { book: "john", ref: "2:12", quote: "his mother, and his brethren" },
+    { book: "matthew", ref: "12:46", quote: "his mother and his brethren" } ] },
+  { ids: { john: "jesus-brethren", mark: "jesus-family" }, evidence: [
+    { book: "john", ref: "2:12", quote: "his mother, and his brethren" },
+    { book: "mark", ref: "3:31", quote: "his brethren and his mother" } ] },
+  { ids: { john: "jesus-brethren", luke: "jesus-family" }, evidence: [
+    { book: "john", ref: "2:12", quote: "his mother, and his brethren" },
+    { book: "luke", ref: "8:19", quote: "his mother and his brethren" } ] },
+  { ids: { john: "mother-of-jesus", matthew: "mary" }, evidence: [
+    { book: "john", ref: "2:12", quote: "his mother, and his brethren" },
+    { book: "matthew", ref: "12:46", quote: "his mother and his brethren" } ] },
+  { ids: { john: "mother-of-jesus", luke: "mary" }, evidence: [
+    { book: "john", ref: "2:12", quote: "his mother, and his brethren" },
+    { book: "luke", ref: "8:19", quote: "his mother and his brethren" } ] },
+  { ids: { john: "moses", numbers: "moses" }, evidence: [
+    { book: "john", ref: "3:14", quote: "Moses lifted up the serpent in the wilderness" },
+    { book: "numbers", ref: "21:9", quote: "Moses made a serpent of brass, and put it upon a pole" } ] },
+  { ids: { john: "jacob", genesis: "jacob" }, evidence: [
+    { book: "john", ref: "4:5", quote: "the parcel of ground that Jacob gave to his son Joseph" },
+    { book: "genesis", ref: "48:22", quote: "I have given to thee one portion above thy brethren" } ] }
 ];
