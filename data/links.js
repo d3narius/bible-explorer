@@ -655,5 +655,20 @@ window.LINKS = [
     { book: "romans", ref: "5:14", quote: "death reigned from Adam" } ] },
   { ids: { "1corinthians": "barnabas", acts: "barnabas" }, evidence: [
     { book: "1corinthians", ref: "9:6", quote: "I only and Barnabas" },
-    { book: "acts", ref: "15:2", quote: "Paul and Barnabas" } ] }
+    { book: "acts", ref: "15:2", quote: "Paul and Barnabas" } ] },
+  { ids: { "2corinthians": "paul", "acts": "paul" }, evidence: [
+    { book: "2corinthians", ref: "11:33", quote: "through a window in a basket was I let down by the wall" },
+    { book: "acts", ref: "9:25", quote: "let him down by the wall in a basket" } ] },
+  { ids: { "2corinthians": "paul", "1corinthians": "paul" }, evidence: [
+    { book: "2corinthians", ref: "1:1", quote: "Paul, an apostle of Jesus Christ by the will of God" },
+    { book: "1corinthians", ref: "1:1", quote: "Paul, called to be an apostle of Jesus Christ through the will of God" } ] },
+  { ids: { "2corinthians": "moses", "exodus": "moses" }, evidence: [
+    { book: "2corinthians", ref: "3:13", quote: "Moses, which put a vail over his face" },
+    { book: "exodus", ref: "34:33", quote: "he put a vail on his face" } ] },
+  { ids: { "2corinthians": "eve", "genesis": "eve" }, evidence: [
+    { book: "2corinthians", ref: "11:3", quote: "the serpent beguiled Eve" },
+    { book: "genesis", ref: "3:13", quote: "The serpent beguiled me" } ] },
+  { ids: { "2corinthians": "abraham", "romans": "abraham" }, evidence: [
+    { book: "2corinthians", ref: "11:22", quote: "the seed of Abraham" },
+    { book: "romans", ref: "11:1", quote: "of the seed of Abraham" } ] }
 ];
