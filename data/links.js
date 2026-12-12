@@ -766,5 +766,66 @@ window.LINKS = [
     { book: "colossians", ref: "4:8", quote: "Whom I have sent unto you" } ] },
   { ids: { "philemon": "onesimus", "colossians": "onesimus" }, evidence: [
     { book: "philemon", ref: "1:16", quote: "a brother beloved" },
-    { book: "colossians", ref: "4:9", quote: "Onesimus, a faithful and beloved brother" } ] }
+    { book: "colossians", ref: "4:9", quote: "Onesimus, a faithful and beloved brother" } ] },
+  { ids: { "james": "abraham", "genesis": "abraham" }, evidence: [
+    { book: "james", ref: "2:21", quote: "offered Isaac his son upon the altar" },
+    { book: "genesis", ref: "22:9", quote: "bound Isaac his son, and laid him on the altar" } ] },
+  { ids: { "james": "abraham", "romans": "abraham" }, evidence: [
+    { book: "james", ref: "2:23", quote: "Abraham believed God, and it was imputed unto him for righteousness" },
+    { book: "romans", ref: "4:3", quote: "Abraham believed God, and it was counted unto him for righteousness" } ] },
+  { ids: { "james": "abraham", "hebrews": "abraham" }, evidence: [
+    { book: "james", ref: "2:21", quote: "offered Isaac his son upon the altar" },
+    { book: "hebrews", ref: "11:17", quote: "offered up Isaac" } ] },
+  { ids: { "james": "isaac", "genesis": "isaac" }, evidence: [
+    { book: "james", ref: "2:21", quote: "offered Isaac his son upon the altar" },
+    { book: "genesis", ref: "22:9", quote: "bound Isaac his son, and laid him on the altar" } ] },
+  { ids: { "james": "isaac", "hebrews": "isaac" }, evidence: [
+    { book: "james", ref: "2:21", quote: "offered Isaac his son" },
+    { book: "hebrews", ref: "11:17", quote: "offered up Isaac" } ] },
+  { ids: { "james": "rahab", "joshua": "rahab" }, evidence: [
+    { book: "james", ref: "2:25", quote: "Rahab the harlot" },
+    { book: "james", ref: "2:25", quote: "received the messengers" },
+    { book: "joshua", ref: "6:25", quote: "Rahab the harlot" },
+    { book: "joshua", ref: "6:25", quote: "she hid the messengers" } ] },
+  { ids: { "james": "rahab", "hebrews": "rahab" }, evidence: [
+    { book: "james", ref: "2:25", quote: "Rahab the harlot justified by works, when she had received the messengers" },
+    { book: "hebrews", ref: "11:31", quote: "the harlot Rahab perished not with them that believed not, when she had received the spies" } ] },
+  { ids: { "james": "elias", "luke": "elias" }, evidence: [
+    { book: "james", ref: "5:17", quote: "three years and six months" },
+    { book: "luke", ref: "4:25", quote: "the heaven was shut up three years and six months" } ] },
+  { ids: { "1peter": "peter", "2peter": "peter" }, evidence: [
+    { book: "1peter", ref: "1:1", quote: "Peter, an apostle of Jesus Christ" },
+    { book: "2peter", ref: "1:1", quote: "Simon Peter, a servant and an apostle of Jesus Christ" } ] },
+  { ids: { "2peter": "peter", "matthew": "peter" }, evidence: [
+    { book: "2peter", ref: "1:17", quote: "This is my beloved Son, in whom I am well pleased" },
+    { book: "2peter", ref: "1:18", quote: "we were with him in the holy mount" },
+    { book: "matthew", ref: "17:1", quote: "Jesus taketh Peter, James, and John his brother" },
+    { book: "matthew", ref: "17:5", quote: "This is my beloved Son, in whom I am well pleased" } ] },
+  { ids: { "1peter": "sara", "genesis": "sarah" }, evidence: [
+    { book: "1peter", ref: "3:6", quote: "Sara obeyed Abraham, calling him lord" },
+    { book: "genesis", ref: "18:12", quote: "my lord being old also" } ] },
+  { ids: { "1peter": "abraham", "genesis": "abraham" }, evidence: [
+    { book: "1peter", ref: "3:6", quote: "Sara obeyed Abraham, calling him lord" },
+    { book: "genesis", ref: "18:12", quote: "my lord being old also" } ] },
+  { ids: { "1peter": "noah", "genesis": "noah" }, evidence: [
+    { book: "1peter", ref: "3:20", quote: "in the days of Noah, while the ark was a preparing" },
+    { book: "genesis", ref: "7:7", quote: "Noah went in" },
+    { book: "genesis", ref: "7:7", quote: "into the ark" } ] },
+  { ids: { "2peter": "noah", "genesis": "noah" }, evidence: [
+    { book: "2peter", ref: "2:5", quote: "bringing in the flood upon the world of the ungodly" },
+    { book: "genesis", ref: "7:6", quote: "the flood of waters was upon the earth" } ] },
+  { ids: { "2peter": "noah", "1peter": "noah" }, evidence: [
+    { book: "2peter", ref: "2:5", quote: "saved Noah the eighth person" },
+    { book: "1peter", ref: "3:20", quote: "eight souls were saved by water" } ] },
+  { ids: { "2peter": "lot", "genesis": "lot" }, evidence: [
+    { book: "2peter", ref: "2:6", quote: "condemned them with an overthrow" },
+    { book: "2peter", ref: "2:7", quote: "delivered just Lot" },
+    { book: "genesis", ref: "19:29", quote: "sent Lot out of the midst of the overthrow" } ] },
+  { ids: { "2peter": "lot", "luke": "lot" }, evidence: [
+    { book: "2peter", ref: "2:6", quote: "the cities of Sodom and Gomorrha" },
+    { book: "2peter", ref: "2:7", quote: "delivered just Lot" },
+    { book: "luke", ref: "17:29", quote: "Lot went out of Sodom" } ] },
+  { ids: { "2peter": "balaam", "numbers": "balaam" }, evidence: [
+    { book: "2peter", ref: "2:16", quote: "the dumb ass speaking with man's voice" },
+    { book: "numbers", ref: "22:28", quote: "the LORD opened the mouth of the ass, and she said unto Balaam" } ] }
 ];
