@@ -1324,5 +1324,20 @@ window.LINKS = [
     { book: "amos", ref: "1:1", quote: "Jeroboam the son of Joash king of Israel" } ] },
   { ids: { "hosea": "jeroboam", "amos": "jeroboam" }, evidence: [
     { book: "hosea", ref: "1:1", quote: "in the days of Jeroboam the son of Joash, king of Israel" },
-    { book: "amos", ref: "1:1", quote: "in the days of Jeroboam the son of Joash king of Israel" } ] }
+    { book: "amos", ref: "1:1", quote: "in the days of Jeroboam the son of Joash king of Israel" } ] },
+  { ids: { "jeremiah": "micah", "micah": "micah" }, evidence: [
+    { book: "jeremiah", ref: "26:18", quote: "Micah the Morasthite prophesied in the days of Hezekiah king of Judah" },
+    { book: "micah", ref: "1:1", quote: "Micah the Morasthite in the days of Jotham, Ahaz, and Hezekiah" } ] },
+  { ids: { "numbers": "balak", "micah": "balak" }, evidence: [
+    { book: "numbers", ref: "22:4", quote: "Balak the son of Zippor was king of the Moabites" },
+    { book: "micah", ref: "6:5", quote: "Balak king of Moab" } ] },
+  { ids: { "numbers": "balaam", "micah": "balaam" }, evidence: [
+    { book: "numbers", ref: "22:5", quote: "Balaam the son of Beor" },
+    { book: "micah", ref: "6:5", quote: "Balaam the son of Beor" } ] },
+  { ids: { "jeremiah": "josiah", "zephaniah": "josiah" }, evidence: [
+    { book: "jeremiah", ref: "1:2", quote: "Josiah the son of Amon king of Judah" },
+    { book: "zephaniah", ref: "1:1", quote: "Josiah the son of Amon, king of Judah" } ] },
+  { ids: { "2kings": "josiah", "zephaniah": "josiah" }, evidence: [
+    { book: "2kings", ref: "21:26", quote: "Josiah his son reigned in his stead" },
+    { book: "zephaniah", ref: "1:1", quote: "Josiah the son of Amon, king of Judah" } ] }
 ];
