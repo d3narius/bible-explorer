@@ -618,5 +618,42 @@ window.LINKS = [
     { book: "acts", ref: "19:21", quote: "when he had passed through Macedonia and Achaia, to go to Jerusalem" } ] },
   { ids: { romans: "jesus", acts: "jesus" }, evidence: [
     { book: "romans", ref: "1:4", quote: "by the resurrection from the dead" },
-    { book: "acts", ref: "4:2", quote: "the resurrection from the dead" } ] }
+    { book: "acts", ref: "4:2", quote: "the resurrection from the dead" } ] },
+  { ids: { "1corinthians": "paul", romans: "paul" }, evidence: [
+    { book: "1corinthians", ref: "1:1", quote: "called to be an apostle" },
+    { book: "romans", ref: "1:1", quote: "called to be an apostle" } ] },
+  { ids: { "1corinthians": "paul", acts: "paul" }, evidence: [
+    { book: "1corinthians", ref: "16:5", quote: "when I shall pass through Macedonia" },
+    { book: "acts", ref: "19:21", quote: "when he had passed through Macedonia" } ] },
+  { ids: { "1corinthians": "apollos", acts: "apollos" }, evidence: [
+    { book: "1corinthians", ref: "1:12", quote: "I of Apollos" },
+    { book: "1corinthians", ref: "1:2", quote: "the church of God which is at Corinth" },
+    { book: "acts", ref: "19:1", quote: "Apollos was at Corinth" } ] },
+  { ids: { "1corinthians": "aquila-priscilla", acts: "aquila-priscilla" }, evidence: [
+    { book: "1corinthians", ref: "16:19", quote: "Aquila and Priscilla" },
+    { book: "acts", ref: "18:26", quote: "Aquila and Priscilla" } ] },
+  { ids: { "1corinthians": "aquila-priscilla", romans: "aquila-priscilla" }, evidence: [
+    { book: "1corinthians", ref: "16:19", quote: "the church that is in their house" },
+    { book: "romans", ref: "16:5", quote: "the church that is in their house" } ] },
+  { ids: { "1corinthians": "jesus", matthew: "jesus" }, evidence: [
+    { book: "1corinthians", ref: "11:24", quote: "Take, eat: this is my body" },
+    { book: "matthew", ref: "26:26", quote: "Take, eat; this is my body" } ] },
+  { ids: { "1corinthians": "jesus", mark: "jesus" }, evidence: [
+    { book: "1corinthians", ref: "11:24", quote: "Take, eat: this is my body" },
+    { book: "mark", ref: "14:22", quote: "Take, eat: this is my body" } ] },
+  { ids: { "1corinthians": "jesus", luke: "jesus" }, evidence: [
+    { book: "1corinthians", ref: "11:24", quote: "this is my body, which is broken for you" },
+    { book: "luke", ref: "22:19", quote: "This is my body which is given for you" } ] },
+  { ids: { "1corinthians": "moses", deuteronomy: "moses" }, evidence: [
+    { book: "1corinthians", ref: "9:9", quote: "Thou shalt not muzzle the mouth of the ox" },
+    { book: "deuteronomy", ref: "25:4", quote: "Thou shalt not muzzle the ox" } ] },
+  { ids: { "1corinthians": "adam", genesis: "adam" }, evidence: [
+    { book: "1corinthians", ref: "15:45", quote: "The first man Adam was made a living soul" },
+    { book: "genesis", ref: "2:7", quote: "man became a living soul" } ] },
+  { ids: { "1corinthians": "adam", romans: "adam" }, evidence: [
+    { book: "1corinthians", ref: "15:22", quote: "in Adam all die" },
+    { book: "romans", ref: "5:14", quote: "death reigned from Adam" } ] },
+  { ids: { "1corinthians": "barnabas", acts: "barnabas" }, evidence: [
+    { book: "1corinthians", ref: "9:6", quote: "I only and Barnabas" },
+    { book: "acts", ref: "15:2", quote: "Paul and Barnabas" } ] }
 ];
